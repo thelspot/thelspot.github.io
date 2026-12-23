@@ -1,0 +1,912 @@
+{
+  "info": {
+    "name": "ResolveDesk v2.0 \u2014 Advanced API Acceptance & Regression",
+    "description": "Run on a fresh loopback-only synthetic SQLite database. Actual Newman CLI execution. Multi-request assertions, no production authentication.",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+  },
+  "variable": [
+    {
+      "key": "base_url",
+      "value": "http://127.0.0.1:8765"
+    },
+    {
+      "key": "ticket_id",
+      "value": ""
+    }
+  ],
+  "item": [
+    {
+      "name": "U01 Create synthetic ticket",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-alice"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"subject\": \"Portfolio demo\", \"body\": \"Synthetic ticket\", \"security\": true}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\", () => pm.response.to.have.status(201));",
+              "pm.collectionVariables.set(\"ticket_id\",pm.response.json().id);",
+              "pm.test(\"Urgent ticket\",()=>pm.expect(pm.response.json().priority).to.eql(\"urgent\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U01 Reject missing body",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-alice"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"subject\": \"Missing\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U02 Triage",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-lead"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/triage",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"security\": true, \"billing\": true}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Urgent precedence and triaged state\",()=>pm.expect(pm.response.json().priority===\"urgent\" && pm.response.json().state===\"triaged\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "R06 Reject array assignee",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-lead"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/assign",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"assignee\": [\"agent-a\"]}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));",
+              "pm.test(\"Precise validation error\",()=>pm.expect(pm.response.json().error===\"invalid_assignee\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U03 Assign",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-lead"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/assign",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"assignee\": \"agent-a\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Assigned agent and state\",()=>pm.expect(pm.response.json().assignee===\"agent-a\" && pm.response.json().state===\"in_progress\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U07 Reject viewer write",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-viewer"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/resolve",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"resolution\": \"Not permitted\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\", () => pm.response.to.have.status(403));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U07 Reject nonowner write",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-agent-b"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/resolve",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"resolution\": \"Not permitted\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\", () => pm.response.to.have.status(403));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U08 Deny cross-customer read",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-bob"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\", () => pm.response.to.have.status(403));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U04 Owner confirms unchanged state",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-agent-a"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"State unchanged\",()=>pm.expect(pm.response.json().state).to.eql(\"in_progress\"));",
+              "pm.test(\"Rejected writes left assignment and resolution unchanged\",()=>pm.expect(pm.response.json().assignee===\"agent-a\" && pm.response.json().resolution===null).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U04 Reject empty resolution",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-agent-a"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/resolve",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"resolution\": \"\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\", () => pm.response.to.have.status(400));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "Record first response",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-agent-a"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/respond",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.collectionVariables.set(\"first_response\",pm.response.json().first_response);",
+              "pm.test(\"First-response timestamp recorded\",()=>pm.expect(typeof pm.response.json().first_response===\"string\" && !isNaN(Date.parse(pm.response.json().first_response))).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "R03 Repeat response remains idempotent",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-agent-a"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/respond",
+        "body": {
+          "mode": "raw",
+          "raw": "{}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"Original first-response timestamp retained\",()=>pm.expect(pm.response.json().first_response===pm.collectionVariables.get(\"first_response\")).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U04 Resolve",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-agent-a"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/resolve",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"resolution\": \"Synthetic issue fixed\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Resolved\",()=>pm.expect(pm.response.json().state).to.eql(\"resolved\"));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U12 Aggregate report",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-lead"
+          }
+        ],
+        "url": "{{base_url}}/aggregate-report"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\", () => pm.response.to.have.status(200));",
+              "pm.test(\"Only approved fields\",()=>pm.expect(Object.keys(pm.response.json()).sort()).to.eql([\"missing_frt\",\"priority_totals\",\"sla_breached\",\"sla_met\",\"unassigned_open\"]));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U12 Deny viewer aggregate",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-viewer"
+          }
+        ],
+        "url": "{{base_url}}/aggregate-report"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\", () => pm.response.to.have.status(403));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "R04 Reject terminal-state re-resolution",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-agent-a"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}/resolve",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"resolution\": \"Overwrite\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 409\",()=>pm.response.to.have.status(409));",
+              "pm.test(\"Terminal state error\",()=>pm.expect(pm.response.json().error===\"terminal_state\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "R04 Read back terminal state",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-alice"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"State still resolved\",()=>pm.expect(pm.response.json().state===\"resolved\").to.eql(true));",
+              "pm.test(\"Original resolution preserved\",()=>pm.expect(pm.response.json().resolution!==\"Overwrite\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "R02 Missing authorization",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": "{{base_url}}/tickets/{{ticket_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 401\",()=>pm.response.to.have.status(401));",
+              "pm.test(\"No ticket data leaked\",()=>pm.expect(Object.keys(pm.response.json()).join()===\"error\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "R02 Forged demo token",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer fake-admin"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 401\",()=>pm.response.to.have.status(401));",
+              "pm.test(\"Authentication failure\",()=>pm.expect(pm.response.json().error===\"unauthenticated\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U03 Create separate unassigned urgent ticket",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-bob"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"subject\": \"Synthetic security report\", \"body\": \"No response yet\", \"security\": true}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 201\",()=>pm.response.to.have.status(201));",
+              "pm.collectionVariables.set(\"urgent_id\",pm.response.json().id);",
+              "pm.test(\"Unique ID and no response\",()=>pm.expect(pm.response.json().id!==pm.collectionVariables.get(\"ticket_id\") && pm.response.json().first_response===null).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U03 Lead warning for unassigned urgent",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-lead"
+          }
+        ],
+        "url": "{{base_url}}/warnings"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"New urgent flagged\",()=>pm.expect(pm.response.json().some(x=>x.id===pm.collectionVariables.get(\"urgent_id\") && x.unassigned_urgent===true)).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U08 Alice list is scoped",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-alice"
+          }
+        ],
+        "url": "{{base_url}}/tickets"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"Only Alice ticket returned\",()=>pm.expect(pm.response.json().length===1 && pm.response.json()[0].id===pm.collectionVariables.get(\"ticket_id\")).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U08 Bob cannot read Alice resolved ticket",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-bob"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{ticket_id}}"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\",()=>pm.response.to.have.status(403));",
+              "pm.test(\"Only error returned\",()=>pm.expect(Object.keys(pm.response.json()).join()===\"error\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "R05 Reject nonboolean priority flag",
+      "request": {
+        "method": "POST",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-bob"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"subject\": \"bad flags\", \"body\": \"invalid\", \"security\": \"yes\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 400\",()=>pm.response.to.have.status(400));",
+              "pm.test(\"Invalid flags reported\",()=>pm.expect(pm.response.json().error===\"invalid_flags\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U03 Reject assignment before triage",
+      "request": {
+        "method": "PATCH",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-lead"
+          },
+          {
+            "key": "Content-Type",
+            "value": "application/json"
+          }
+        ],
+        "url": "{{base_url}}/tickets/{{urgent_id}}/assign",
+        "body": {
+          "mode": "raw",
+          "raw": "{\"assignee\": \"agent-a\"}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        }
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 409\",()=>pm.response.to.have.status(409));",
+              "pm.test(\"Triage required\",()=>pm.expect(pm.response.json().error===\"triage_required\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U09 Cross-check report denominators",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-lead"
+          }
+        ],
+        "url": "{{base_url}}/report"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"Total 2, timed 1, missing 1\",()=>pm.expect(pm.response.json().total===2 && pm.response.json().valid===1 && pm.response.json().missing===1 && pm.response.json().invalid===0).to.eql(true));",
+              "pm.test(\"Coverage 50%, compliance 100%\",()=>pm.expect(pm.response.json().coverage_pct===50 && pm.response.json().compliance_pct===100).to.eql(true));",
+              "pm.test(\"One open unassigned\",()=>pm.expect(pm.response.json().open===1 && pm.response.json().open_assigned===0 && pm.response.json().assignment_pct===0).to.eql(true));",
+              "pm.test(\"Urgent count reconciles\",()=>pm.expect(pm.response.json().priority.urgent.valid===1 && pm.response.json().priority.urgent.missing===1).to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U12 Aggregate reconciles with detailed report",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-admin"
+          }
+        ],
+        "url": "{{base_url}}/aggregate-report"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 200\",()=>pm.response.to.have.status(200));",
+              "pm.test(\"Two urgent, met 1, missing 1\",()=>pm.expect(pm.response.json().priority_totals.urgent===2 && pm.response.json().sla_met===1 && pm.response.json().sla_breached===0 && pm.response.json().missing_frt===1 && pm.response.json().unassigned_open===1).to.eql(true));",
+              "pm.test(\"Only allowed aggregate fields\",()=>pm.expect(Object.keys(pm.response.json()).sort().join() === \"missing_frt,priority_totals,sla_breached,sla_met,unassigned_open\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "name": "U07 Viewer blocked from detailed report",
+      "request": {
+        "method": "GET",
+        "header": [
+          {
+            "key": "Authorization",
+            "value": "Bearer demo-viewer"
+          }
+        ],
+        "url": "{{base_url}}/report"
+      },
+      "event": [
+        {
+          "listen": "test",
+          "script": {
+            "type": "text/javascript",
+            "exec": [
+              "pm.test(\"HTTP 403\",()=>pm.response.to.have.status(403));",
+              "pm.test(\"Report not disclosed\",()=>pm.expect(Object.keys(pm.response.json()).join()===\"error\").to.eql(true));"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}

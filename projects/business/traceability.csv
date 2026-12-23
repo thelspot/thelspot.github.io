@@ -1,0 +1,8 @@
+rule,gap,proposed_control,story,validation
+BR-01,Duplicate entries,Unique ticket identifier,P01,Submit two valid requests; compare IDs
+BR-02,Inconsistent priority,Explicit triage policy,P02,Verify rule-based classification
+BR-03,Unclear ownership,Assignment field and queue,P03,Filter by assignee
+BR-04,No timing evidence,Timestamp and SLA target,P05,Test exact SLA boundary
+BR-05,Unauthorized edits,Role-based permissions,P06,Viewer write denied
+BR-06,Lost change history,Status audit trail,P07,Reopen records transition
+BR-07,Biased KPI denominator,Report missing timestamps,P08,Compare KPI with hand calculation

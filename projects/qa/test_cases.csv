@@ -1,0 +1,14 @@
+id,scenario,expected,status,story
+QA01,security issue,urgent,Automated pass,P02
+QA02,billing failure,high,Automated pass,P02
+QA03,other issue,normal,Automated pass,P02
+QA04,viewer edits,denied,Automated pass,P06
+QA05,agent edits,allowed,Automated pass,P06
+QA06,urgent 60/61 minutes,pass/fail,Automated pass,P05
+QA07,high 240/241 minutes,pass/fail,Automated pass,P05
+QA08,normal 1440/1441 minutes,pass/fail,Automated pass,P05
+QA09,missing timestamp,unknown,Automated pass,P08
+QA10,negative minutes,error,Automated pass,P05
+QA11,closed to triaged,allowed,Automated pass,P07
+QA12,new to closed,denied,Automated pass,P04
+QA13,viewer transition,denied,Automated pass,P06

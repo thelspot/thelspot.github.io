@@ -1,0 +1,1 @@
+Validation: 12 frames; 36 boxes; 3 persistent track IDs; 0 out-of-bounds boxes. Labels derived from image-generation coordinates, not independent manual annotation. Bounding-box area used; no segmentation mask. CVAT import not yet tested.

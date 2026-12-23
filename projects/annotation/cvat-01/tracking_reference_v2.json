@@ -1,0 +1,2696 @@
+{
+  "A": [
+    {
+      "frame": 0,
+      "box": [
+        0,
+        106,
+        20,
+        143
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 592,
+      "truncated": true
+    },
+    {
+      "frame": 1,
+      "box": [
+        0,
+        107,
+        31,
+        144
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 933,
+      "truncated": true
+    },
+    {
+      "frame": 2,
+      "box": [
+        0,
+        107,
+        41,
+        144
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1243,
+      "truncated": true
+    },
+    {
+      "frame": 3,
+      "box": [
+        0,
+        108,
+        52,
+        145
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1614,
+      "truncated": true
+    },
+    {
+      "frame": 4,
+      "box": [
+        0,
+        109,
+        62,
+        146
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": true
+    },
+    {
+      "frame": 5,
+      "box": [
+        11,
+        109,
+        73,
+        146
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 6,
+      "box": [
+        22,
+        110,
+        84,
+        147
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 7,
+      "box": [
+        32,
+        110,
+        94,
+        147
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 8,
+      "box": [
+        43,
+        111,
+        105,
+        148
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 9,
+      "box": [
+        53,
+        111,
+        115,
+        148
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 10,
+      "box": [
+        64,
+        112,
+        126,
+        149
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 11,
+      "box": [
+        75,
+        112,
+        137,
+        149
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 12,
+      "box": [
+        85,
+        113,
+        147,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 13,
+      "box": [
+        96,
+        113,
+        158,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 14,
+      "box": [
+        106,
+        113,
+        168,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 15,
+      "box": [
+        117,
+        113,
+        179,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 16,
+      "box": [
+        128,
+        113,
+        190,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 17,
+      "box": [
+        138,
+        113,
+        200,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 18,
+      "box": [
+        149,
+        113,
+        211,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 19,
+      "box": [
+        159,
+        113,
+        221,
+        150
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 20,
+      "box": [
+        170,
+        112,
+        232,
+        149
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 21,
+      "box": [
+        181,
+        112,
+        243,
+        149
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 22,
+      "box": [
+        191,
+        112,
+        253,
+        149
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 23,
+      "box": [
+        202,
+        111,
+        264,
+        148
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 24,
+      "box": [
+        212,
+        111,
+        274,
+        148
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 25,
+      "box": [
+        223,
+        110,
+        285,
+        147
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 26,
+      "box": [
+        234,
+        110,
+        296,
+        147
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 27,
+      "box": [
+        244,
+        109,
+        306,
+        146
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 222,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 28,
+      "box": [
+        255,
+        108,
+        317,
+        145
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 623,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 29,
+      "box": [
+        265,
+        108,
+        327,
+        145
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 933,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 30,
+      "box": [
+        276,
+        107,
+        338,
+        144
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1274,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 31,
+      "box": [
+        287,
+        106,
+        349,
+        143
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1651,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 32,
+      "box": [
+        297,
+        106,
+        359,
+        143
+      ],
+      "outside": true,
+      "occluded": false,
+      "hidden_pixels": 1948,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 33,
+      "box": [
+        308,
+        105,
+        370,
+        142
+      ],
+      "outside": true,
+      "occluded": false,
+      "hidden_pixels": 1948,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 34,
+      "box": [
+        319,
+        104,
+        381,
+        141
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1879,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 35,
+      "box": [
+        329,
+        104,
+        391,
+        141
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1578,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 36,
+      "box": [
+        340,
+        103,
+        402,
+        140
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1201,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 37,
+      "box": [
+        350,
+        102,
+        412,
+        139
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 891,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 38,
+      "box": [
+        361,
+        102,
+        423,
+        139
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 597,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 39,
+      "box": [
+        372,
+        101,
+        434,
+        138
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 455,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 40,
+      "box": [
+        382,
+        101,
+        444,
+        138
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 514,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 41,
+      "box": [
+        393,
+        100,
+        455,
+        137
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 552,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 42,
+      "box": [
+        403,
+        100,
+        465,
+        137
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 500,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 43,
+      "box": [
+        414,
+        100,
+        476,
+        137
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 415,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 44,
+      "box": [
+        425,
+        99,
+        487,
+        136
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 226,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 45,
+      "box": [
+        435,
+        99,
+        497,
+        136
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 29,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 46,
+      "box": [
+        446,
+        99,
+        508,
+        136
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 47,
+      "box": [
+        456,
+        99,
+        518,
+        136
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 48,
+      "box": [
+        467,
+        99,
+        529,
+        136
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 49,
+      "box": [
+        478,
+        99,
+        540,
+        136
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 50,
+      "box": [
+        488,
+        99,
+        550,
+        136
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 51,
+      "box": [
+        499,
+        99,
+        561,
+        136
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 52,
+      "box": [
+        509,
+        100,
+        571,
+        137
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 53,
+      "box": [
+        520,
+        100,
+        582,
+        137
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 54,
+      "box": [
+        531,
+        101,
+        593,
+        138
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 55,
+      "box": [
+        541,
+        101,
+        603,
+        138
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 56,
+      "box": [
+        552,
+        102,
+        614,
+        139
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 57,
+      "box": [
+        562,
+        102,
+        624,
+        139
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 58,
+      "box": [
+        573,
+        103,
+        635,
+        140
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 59,
+      "box": [
+        584,
+        103,
+        640,
+        140
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1850,
+      "truncated": true
+    },
+    {
+      "frame": 60,
+      "box": [
+        594,
+        104,
+        640,
+        141
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1504,
+      "truncated": true
+    },
+    {
+      "frame": 61,
+      "box": [
+        605,
+        105,
+        640,
+        142
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1139,
+      "truncated": true
+    },
+    {
+      "frame": 62,
+      "box": [
+        615,
+        105,
+        640,
+        142
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 829,
+      "truncated": true
+    },
+    {
+      "frame": 63,
+      "box": [
+        626,
+        106,
+        640,
+        143
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 482,
+      "truncated": true
+    }
+  ],
+  "B": [
+    {
+      "frame": 0,
+      "box": [
+        621,
+        189,
+        640,
+        226
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 555,
+      "truncated": true
+    },
+    {
+      "frame": 1,
+      "box": [
+        610,
+        188,
+        640,
+        225
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 902,
+      "truncated": true
+    },
+    {
+      "frame": 2,
+      "box": [
+        600,
+        187,
+        640,
+        224
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1212,
+      "truncated": true
+    },
+    {
+      "frame": 3,
+      "box": [
+        589,
+        186,
+        640,
+        223
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1577,
+      "truncated": true
+    },
+    {
+      "frame": 4,
+      "box": [
+        579,
+        185,
+        640,
+        222
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1923,
+      "truncated": true
+    },
+    {
+      "frame": 5,
+      "box": [
+        568,
+        184,
+        630,
+        221
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 6,
+      "box": [
+        557,
+        183,
+        619,
+        220
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 7,
+      "box": [
+        547,
+        183,
+        609,
+        220
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 8,
+      "box": [
+        536,
+        182,
+        598,
+        219
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 9,
+      "box": [
+        526,
+        181,
+        588,
+        218
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 10,
+      "box": [
+        515,
+        181,
+        577,
+        218
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 11,
+      "box": [
+        504,
+        180,
+        566,
+        217
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 12,
+      "box": [
+        494,
+        180,
+        556,
+        217
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 13,
+      "box": [
+        483,
+        179,
+        545,
+        216
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 14,
+      "box": [
+        473,
+        179,
+        535,
+        216
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 15,
+      "box": [
+        462,
+        179,
+        524,
+        216
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 16,
+      "box": [
+        451,
+        179,
+        513,
+        216
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 17,
+      "box": [
+        441,
+        179,
+        503,
+        216
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 18,
+      "box": [
+        430,
+        179,
+        492,
+        216
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 19,
+      "box": [
+        420,
+        180,
+        482,
+        217
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 20,
+      "box": [
+        409,
+        180,
+        471,
+        217
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 21,
+      "box": [
+        398,
+        180,
+        460,
+        217
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 22,
+      "box": [
+        388,
+        181,
+        450,
+        218
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 23,
+      "box": [
+        377,
+        182,
+        439,
+        219
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 74,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 24,
+      "box": [
+        367,
+        182,
+        429,
+        219
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 359,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 25,
+      "box": [
+        356,
+        183,
+        418,
+        220
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 655,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 26,
+      "box": [
+        345,
+        184,
+        407,
+        221
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 964,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 27,
+      "box": [
+        335,
+        185,
+        397,
+        222
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1274,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 28,
+      "box": [
+        324,
+        186,
+        386,
+        223
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1651,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 29,
+      "box": [
+        314,
+        187,
+        376,
+        224
+      ],
+      "outside": true,
+      "occluded": false,
+      "hidden_pixels": 1948,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 30,
+      "box": [
+        303,
+        188,
+        365,
+        225
+      ],
+      "outside": true,
+      "occluded": false,
+      "hidden_pixels": 1948,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 31,
+      "box": [
+        292,
+        189,
+        354,
+        226
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1879,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 32,
+      "box": [
+        282,
+        189,
+        344,
+        226
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1578,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 33,
+      "box": [
+        271,
+        190,
+        333,
+        227
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 1201,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 34,
+      "box": [
+        260,
+        191,
+        322,
+        228
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 860,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 35,
+      "box": [
+        250,
+        192,
+        312,
+        229
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 550,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 36,
+      "box": [
+        239,
+        193,
+        301,
+        230
+      ],
+      "outside": false,
+      "occluded": true,
+      "hidden_pixels": 149,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 37,
+      "box": [
+        229,
+        194,
+        291,
+        231
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 38,
+      "box": [
+        218,
+        195,
+        280,
+        232
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 39,
+      "box": [
+        207,
+        196,
+        269,
+        233
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 40,
+      "box": [
+        197,
+        196,
+        259,
+        233
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 41,
+      "box": [
+        186,
+        197,
+        248,
+        234
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 42,
+      "box": [
+        176,
+        198,
+        238,
+        235
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 43,
+      "box": [
+        165,
+        198,
+        227,
+        235
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 44,
+      "box": [
+        154,
+        198,
+        216,
+        235
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 45,
+      "box": [
+        144,
+        199,
+        206,
+        236
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 46,
+      "box": [
+        133,
+        199,
+        195,
+        236
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 47,
+      "box": [
+        123,
+        199,
+        185,
+        236
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 48,
+      "box": [
+        112,
+        199,
+        174,
+        236
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 49,
+      "box": [
+        101,
+        199,
+        163,
+        236
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 50,
+      "box": [
+        91,
+        199,
+        153,
+        236
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 51,
+      "box": [
+        80,
+        198,
+        142,
+        235
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 52,
+      "box": [
+        70,
+        198,
+        132,
+        235
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 53,
+      "box": [
+        59,
+        197,
+        121,
+        234
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 54,
+      "box": [
+        48,
+        197,
+        110,
+        234
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 55,
+      "box": [
+        38,
+        196,
+        100,
+        233
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 56,
+      "box": [
+        27,
+        195,
+        89,
+        232
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 57,
+      "box": [
+        17,
+        195,
+        79,
+        232
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 58,
+      "box": [
+        6,
+        194,
+        68,
+        231
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1948,
+      "truncated": false
+    },
+    {
+      "frame": 59,
+      "box": [
+        0,
+        193,
+        57,
+        230
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1875,
+      "truncated": true
+    },
+    {
+      "frame": 60,
+      "box": [
+        0,
+        192,
+        47,
+        229
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1541,
+      "truncated": true
+    },
+    {
+      "frame": 61,
+      "box": [
+        0,
+        191,
+        36,
+        228
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 1170,
+      "truncated": true
+    },
+    {
+      "frame": 62,
+      "box": [
+        0,
+        190,
+        26,
+        227
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 860,
+      "truncated": true
+    },
+    {
+      "frame": 63,
+      "box": [
+        0,
+        189,
+        15,
+        226
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 519,
+      "truncated": true
+    }
+  ],
+  "C": [
+    {
+      "frame": 0,
+      "box": [
+        445,
+        350,
+        466,
+        360
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 154,
+      "truncated": true
+    },
+    {
+      "frame": 1,
+      "box": [
+        442,
+        344,
+        465,
+        360
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 290,
+      "truncated": true
+    },
+    {
+      "frame": 2,
+      "box": [
+        441,
+        338,
+        464,
+        360
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 424,
+      "truncated": true
+    },
+    {
+      "frame": 3,
+      "box": [
+        439,
+        332,
+        462,
+        360
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 530,
+      "truncated": true
+    },
+    {
+      "frame": 4,
+      "box": [
+        438,
+        326,
+        461,
+        357
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 5,
+      "box": [
+        436,
+        320,
+        459,
+        351
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 6,
+      "box": [
+        435,
+        314,
+        458,
+        345
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 7,
+      "box": [
+        433,
+        308,
+        456,
+        339
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 8,
+      "box": [
+        432,
+        302,
+        455,
+        333
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 9,
+      "box": [
+        430,
+        296,
+        453,
+        327
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 10,
+      "box": [
+        429,
+        290,
+        452,
+        321
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 11,
+      "box": [
+        427,
+        284,
+        450,
+        315
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 12,
+      "box": [
+        426,
+        278,
+        449,
+        309
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 13,
+      "box": [
+        425,
+        272,
+        448,
+        303
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 14,
+      "box": [
+        423,
+        266,
+        446,
+        297
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 15,
+      "box": [
+        422,
+        260,
+        445,
+        291
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 16,
+      "box": [
+        421,
+        254,
+        444,
+        285
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 17,
+      "box": [
+        420,
+        248,
+        443,
+        279
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 18,
+      "box": [
+        419,
+        242,
+        442,
+        273
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 19,
+      "box": [
+        418,
+        236,
+        441,
+        267
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 20,
+      "box": [
+        417,
+        230,
+        440,
+        261
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 21,
+      "box": [
+        416,
+        224,
+        439,
+        255
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 22,
+      "box": [
+        416,
+        218,
+        439,
+        249
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 23,
+      "box": [
+        415,
+        212,
+        438,
+        243
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 24,
+      "box": [
+        414,
+        206,
+        437,
+        237
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 25,
+      "box": [
+        414,
+        200,
+        437,
+        231
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 26,
+      "box": [
+        413,
+        194,
+        436,
+        225
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 27,
+      "box": [
+        413,
+        188,
+        436,
+        219
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 28,
+      "box": [
+        412,
+        182,
+        435,
+        213
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 29,
+      "box": [
+        412,
+        176,
+        435,
+        207
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 30,
+      "box": [
+        412,
+        170,
+        435,
+        201
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 31,
+      "box": [
+        412,
+        164,
+        435,
+        195
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 32,
+      "box": [
+        412,
+        158,
+        435,
+        189
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 33,
+      "box": [
+        412,
+        152,
+        435,
+        183
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 34,
+      "box": [
+        412,
+        146,
+        435,
+        177
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 35,
+      "box": [
+        412,
+        140,
+        435,
+        171
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 36,
+      "box": [
+        413,
+        134,
+        436,
+        165
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 37,
+      "box": [
+        413,
+        128,
+        436,
+        159
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 38,
+      "box": [
+        414,
+        122,
+        437,
+        153
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 39,
+      "box": [
+        414,
+        116,
+        437,
+        147
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 40,
+      "box": [
+        415,
+        110,
+        438,
+        141
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 41,
+      "box": [
+        416,
+        104,
+        439,
+        135
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 42,
+      "box": [
+        416,
+        98,
+        439,
+        129
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 43,
+      "box": [
+        417,
+        92,
+        440,
+        123
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 44,
+      "box": [
+        418,
+        86,
+        441,
+        117
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 45,
+      "box": [
+        419,
+        80,
+        442,
+        111
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 46,
+      "box": [
+        420,
+        74,
+        443,
+        105
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 47,
+      "box": [
+        421,
+        68,
+        444,
+        99
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 48,
+      "box": [
+        422,
+        62,
+        445,
+        93
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 49,
+      "box": [
+        423,
+        56,
+        446,
+        87
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 50,
+      "box": [
+        425,
+        50,
+        448,
+        81
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 51,
+      "box": [
+        426,
+        44,
+        449,
+        75
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 52,
+      "box": [
+        427,
+        38,
+        450,
+        69
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 53,
+      "box": [
+        429,
+        32,
+        452,
+        63
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 54,
+      "box": [
+        430,
+        26,
+        453,
+        57
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 55,
+      "box": [
+        432,
+        20,
+        455,
+        51
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 56,
+      "box": [
+        433,
+        14,
+        456,
+        45
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 57,
+      "box": [
+        435,
+        8,
+        458,
+        39
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 58,
+      "box": [
+        436,
+        2,
+        459,
+        33
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 557,
+      "truncated": false
+    },
+    {
+      "frame": 59,
+      "box": [
+        438,
+        0,
+        461,
+        27
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 515,
+      "truncated": true
+    },
+    {
+      "frame": 60,
+      "box": [
+        439,
+        0,
+        462,
+        21
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 403,
+      "truncated": true
+    },
+    {
+      "frame": 61,
+      "box": [
+        441,
+        0,
+        464,
+        15
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 267,
+      "truncated": true
+    },
+    {
+      "frame": 62,
+      "box": [
+        443,
+        0,
+        464,
+        9
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 133,
+      "truncated": true
+    },
+    {
+      "frame": 63,
+      "box": [
+        449,
+        0,
+        462,
+        3
+      ],
+      "outside": false,
+      "occluded": false,
+      "hidden_pixels": 0,
+      "object_pixels": 27,
+      "truncated": true
+    }
+  ]
+}

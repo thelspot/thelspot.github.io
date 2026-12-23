@@ -1,0 +1,65 @@
+{
+  "tracking_reference": {
+    "pass": true,
+    "states": 1620,
+    "matched_visible_frames": 1363,
+    "mean_iou": 0.984263,
+    "min_iou": 0.900114,
+    "max_edge_deviation_px": 1.5,
+    "issues": []
+  },
+  "tracking_candidate": {
+    "pass": false,
+    "states": 1620,
+    "matched_visible_frames": 1362,
+    "mean_iou": 0.982499,
+    "min_iou": 0.052411,
+    "max_edge_deviation_px": 34.0,
+    "issues": [
+      "A:48 geometry",
+      "A:68 geometry",
+      "C:90 visibility",
+      "F:108 visibility",
+      "I:68 geometry"
+    ]
+  },
+  "segmentation_reference": {
+    "pass": true,
+    "expected_instances": 59,
+    "observed_instances": 59,
+    "matched_instances": 59,
+    "mean_iou": 1.0,
+    "min_iou": 1.0,
+    "issues": []
+  },
+  "segmentation_candidate": {
+    "pass": false,
+    "expected_instances": 59,
+    "observed_instances": 58,
+    "matched_instances": 58,
+    "mean_iou": 1.0,
+    "min_iou": 1.0,
+    "issues": [
+      "frame 68: instance count 6 vs 7",
+      "frame 130: class mismatch"
+    ]
+  },
+  "tracking_native_export": {
+    "pass": true,
+    "states": 1620,
+    "matched_visible_frames": 1363,
+    "mean_iou": 0.984268,
+    "min_iou": 0.900114,
+    "max_edge_deviation_px": 1.5,
+    "issues": []
+  },
+  "segmentation_native_export": {
+    "pass": true,
+    "expected_instances": 59,
+    "observed_instances": 59,
+    "matched_instances": 59,
+    "mean_iou": 1.0,
+    "min_iou": 1.0,
+    "issues": []
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "frames": 180,
+  "tracks": 9,
+  "track_frame_states": 1620,
+  "visible_boxes": 1363,
+  "partial_occlusion_states": 521,
+  "outside_states": 257,
+  "keyframes": 646,
+  "min_iou": 0.9001135073779796,
+  "max_edge_error_px": 1.5,
+  "segmentation_images": 8,
+  "segmentation_instances": 59,
+  "segmentation_shapes": {
+    "mask": 47,
+    "polygon": 12
+  },
+  "tracks_detail": {
+    "A": {
+      "label": "Cart",
+      "visible_frames": 162,
+      "keyframes": 48,
+      "partial_occlusion_frames": 61,
+      "outside_frames": 18,
+      "mean_iou": 0.98388340817622,
+      "min_iou": 0.9330260271883825,
+      "max_edge_error": 1.125
+    },
+    "B": {
+      "label": "Cart",
+      "visible_frames": 138,
+      "keyframes": 39,
+      "partial_occlusion_frames": 95,
+      "outside_frames": 42,
+      "mean_iou": 0.9883469246462648,
+      "min_iou": 0.9674479166666666,
+      "max_edge_error": 0.8500000000000227
+    },
+    "C": {
+      "label": "Person",
+      "visible_frames": 157,
+      "keyframes": 140,
+      "partial_occlusion_frames": 52,
+      "outside_frames": 23,
+      "mean_iou": 0.991025117080823,
+      "min_iou": 0.9010989010989011,
+      "max_edge_error": 1.3333333333333428
+    },
+    "D": {
+      "label": "Person",
+      "visible_frames": 155,
+      "keyframes": 141,
+      "partial_occlusion_frames": 48,
+      "outside_frames": 25,
+      "mean_iou": 0.9921738372185961,
+      "min_iou": 0.9001135073779796,
+      "max_edge_error": 1.5
+    },
+    "E": {
+      "label": "Forklift",
+      "visible_frames": 180,
+      "keyframes": 50,
+      "partial_occlusion_frames": 7,
+      "outside_frames": 0,
+      "mean_iou": 0.9796909621671109,
+      "min_iou": 0.9192473539788318,
+      "max_edge_error": 1.4000000000000057
+    },
+    "F": {
+      "label": "Forklift",
+      "visible_frames": 180,
+      "keyframes": 38,
+      "partial_occlusion_frames": 77,
+      "outside_frames": 0,
+      "mean_iou": 0.9739873948403701,
+      "min_iou": 0.9276473685166013,
+      "max_edge_error": 1.1111111111111143
+    },
+    "G": {
+      "label": "Cart",
+      "visible_frames": 104,
+      "keyframes": 38,
+      "partial_occlusion_frames": 89,
+      "outside_frames": 76,
+      "mean_iou": 0.9649856069701807,
+      "min_iou": 0.9209366602687132,
+      "max_edge_error": 1.1538461538461604
+    },
+    "H": {
+      "label": "Person",
+      "visible_frames": 107,
+      "keyframes": 115,
+      "partial_occlusion_frames": 53,
+      "outside_frames": 73,
+      "mean_iou": 0.9965784867774322,
+      "min_iou": 0.9143686502177069,
+      "max_edge_error": 1.0
+    },
+    "I": {
+      "label": "Cart",
+      "visible_frames": 180,
+      "keyframes": 37,
+      "partial_occlusion_frames": 39,
+      "outside_frames": 0,
+      "mean_iou": 0.9874281491874706,
+      "min_iou": 0.9335807050092765,
+      "max_edge_error": 1.5
+    }
+  },
+  "scope": "Source-derived synthetic geometry; prelabel validation only, not independent human review."
+}

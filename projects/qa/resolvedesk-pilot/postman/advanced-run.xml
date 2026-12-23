@@ -1,0 +1,115 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuites name="ResolveDesk v2.0 — Advanced API Acceptance &amp; Regression" tests="28" time="0.118">
+  <testsuite name="U01 Create synthetic ticket" id="c293a48f-d521-421e-936f-578c52652270" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.029">
+    <testcase name="HTTP 201" time="0.029" classname="U01CreateSyntheticTicket"/>
+    <testcase name="Urgent ticket" time="0.029" classname="U01CreateSyntheticTicket"/>
+  </testsuite>
+  <testsuite name="U01 Reject missing body" id="453090ff-7b4f-4f37-8622-809dc0d5b5ae" timestamp="2026-12-23T05:37:57.910Z" tests="1" failures="0" errors="0" time="0.005">
+    <testcase name="HTTP 400" time="0.005" classname="U01RejectMissingBody"/>
+  </testsuite>
+  <testsuite name="U02 Triage" id="68710afd-f914-4f60-8935-0599e23f1ba7" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.007">
+    <testcase name="HTTP 200" time="0.007" classname="U02Triage"/>
+    <testcase name="Urgent precedence and triaged state" time="0.007" classname="U02Triage"/>
+  </testsuite>
+  <testsuite name="R06 Reject array assignee" id="ec55e7ee-bf46-4614-9768-eaced4010144" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 400" time="0.003" classname="R06RejectArrayAssignee"/>
+    <testcase name="Precise validation error" time="0.003" classname="R06RejectArrayAssignee"/>
+  </testsuite>
+  <testsuite name="U03 Assign" id="f4d54c14-25ff-4d78-8b2c-bcf4055ee29e" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 200" time="0.003" classname="U03Assign"/>
+    <testcase name="Assigned agent and state" time="0.003" classname="U03Assign"/>
+  </testsuite>
+  <testsuite name="U07 Reject viewer write" id="9f5a08c7-acf6-489b-9857-b7c798c7f9df" timestamp="2026-12-23T05:37:57.910Z" tests="1" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 403" time="0.003" classname="U07RejectViewerWrite"/>
+  </testsuite>
+  <testsuite name="U07 Reject nonowner write" id="bcff4fe9-54f7-4e52-af6f-0cfdc842927f" timestamp="2026-12-23T05:37:57.910Z" tests="1" failures="0" errors="0" time="0.004">
+    <testcase name="HTTP 403" time="0.004" classname="U07RejectNonownerWrite"/>
+  </testsuite>
+  <testsuite name="U08 Deny cross-customer read" id="6dafd42f-5c9a-4b54-81d5-e6b450c2e050" timestamp="2026-12-23T05:37:57.910Z" tests="1" failures="0" errors="0" time="0.004">
+    <testcase name="HTTP 403" time="0.004" classname="U08DenyCrossCustomerRead"/>
+  </testsuite>
+  <testsuite name="U04 Owner confirms unchanged state" id="e2f269f2-76b4-4700-8bcf-f3098ad76602" timestamp="2026-12-23T05:37:57.910Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 200" time="0.003" classname="U04OwnerConfirmsUnchangedState"/>
+    <testcase name="State unchanged" time="0.003" classname="U04OwnerConfirmsUnchangedState"/>
+    <testcase name="Rejected writes left assignment and resolution unchanged" time="0.003" classname="U04OwnerConfirmsUnchangedState"/>
+  </testsuite>
+  <testsuite name="U04 Reject empty resolution" id="d05edb1a-1eda-4887-92dd-e0996e11e940" timestamp="2026-12-23T05:37:57.910Z" tests="1" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 400" time="0.003" classname="U04RejectEmptyResolution"/>
+  </testsuite>
+  <testsuite name="Record first response" id="f29c41a5-e433-4643-8bb4-41ad6225f521" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 200" time="0.003" classname="RecordFirstResponse"/>
+    <testcase name="First-response timestamp recorded" time="0.003" classname="RecordFirstResponse"/>
+  </testsuite>
+  <testsuite name="R03 Repeat response remains idempotent" id="238e1919-c284-414b-aacb-8b98fff455cc" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.010">
+    <testcase name="HTTP 200" time="0.010" classname="R03RepeatResponseRemainsIdempotent"/>
+    <testcase name="Original first-response timestamp retained" time="0.010" classname="R03RepeatResponseRemainsIdempotent"/>
+  </testsuite>
+  <testsuite name="U04 Resolve" id="5f6af3d4-224e-41be-b05b-cd2767c721c2" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.002">
+    <testcase name="HTTP 200" time="0.002" classname="U04Resolve"/>
+    <testcase name="Resolved" time="0.002" classname="U04Resolve"/>
+  </testsuite>
+  <testsuite name="U12 Aggregate report" id="707f484a-fc51-400a-90d4-896ff8d9c5c5" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.002">
+    <testcase name="HTTP 200" time="0.002" classname="U12AggregateReport"/>
+    <testcase name="Only approved fields" time="0.002" classname="U12AggregateReport"/>
+  </testsuite>
+  <testsuite name="U12 Deny viewer aggregate" id="179634a5-4d3a-4062-9c14-210c0be5a495" timestamp="2026-12-23T05:37:57.910Z" tests="1" failures="0" errors="0" time="0.002">
+    <testcase name="HTTP 403" time="0.002" classname="U12DenyViewerAggregate"/>
+  </testsuite>
+  <testsuite name="R04 Reject terminal-state re-resolution" id="e9dadb1b-bd66-48b0-b0bc-80099674d8a1" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 409" time="0.003" classname="R04RejectTerminalStateReResolution"/>
+    <testcase name="Terminal state error" time="0.003" classname="R04RejectTerminalStateReResolution"/>
+  </testsuite>
+  <testsuite name="R04 Read back terminal state" id="aa87498f-d89a-4418-92d6-a6fea2692956" timestamp="2026-12-23T05:37:57.910Z" tests="3" failures="0" errors="0" time="0.002">
+    <testcase name="HTTP 200" time="0.002" classname="R04ReadBackTerminalState"/>
+    <testcase name="State still resolved" time="0.002" classname="R04ReadBackTerminalState"/>
+    <testcase name="Original resolution preserved" time="0.002" classname="R04ReadBackTerminalState"/>
+  </testsuite>
+  <testsuite name="R02 Missing authorization" id="43d9fe73-a911-4cac-a7d7-1ded86b9fd35" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 401" time="0.003" classname="R02MissingAuthorization"/>
+    <testcase name="No ticket data leaked" time="0.003" classname="R02MissingAuthorization"/>
+  </testsuite>
+  <testsuite name="R02 Forged demo token" id="d976ad71-b24c-4f93-b70d-77d060065d8e" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.001">
+    <testcase name="HTTP 401" time="0.001" classname="R02ForgedDemoToken"/>
+    <testcase name="Authentication failure" time="0.001" classname="R02ForgedDemoToken"/>
+  </testsuite>
+  <testsuite name="U03 Create separate unassigned urgent ticket" id="ec08f382-0b33-4c43-a88a-ea208cb0ec31" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.002">
+    <testcase name="HTTP 201" time="0.002" classname="U03CreateSeparateUnassignedUrgentTicket"/>
+    <testcase name="Unique ID and no response" time="0.002" classname="U03CreateSeparateUnassignedUrgentTicket"/>
+  </testsuite>
+  <testsuite name="U03 Lead warning for unassigned urgent" id="b6bcb887-1ad7-4236-9177-7efb0eff491d" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.002">
+    <testcase name="HTTP 200" time="0.002" classname="U03LeadWarningForUnassignedUrgent"/>
+    <testcase name="New urgent flagged" time="0.002" classname="U03LeadWarningForUnassignedUrgent"/>
+  </testsuite>
+  <testsuite name="U08 Alice list is scoped" id="114c2ad0-5e63-413e-a165-ad6bae488539" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 200" time="0.003" classname="U08AliceListIsScoped"/>
+    <testcase name="Only Alice ticket returned" time="0.003" classname="U08AliceListIsScoped"/>
+  </testsuite>
+  <testsuite name="U08 Bob cannot read Alice resolved ticket" id="03917354-5d35-4dab-b3ce-3909ed4e9106" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 403" time="0.003" classname="U08BobCannotReadAliceResolvedTicket"/>
+    <testcase name="Only error returned" time="0.003" classname="U08BobCannotReadAliceResolvedTicket"/>
+  </testsuite>
+  <testsuite name="R05 Reject nonboolean priority flag" id="d65be4a2-b889-4ff7-afbf-84c221a051de" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 400" time="0.003" classname="R05RejectNonbooleanPriorityFlag"/>
+    <testcase name="Invalid flags reported" time="0.003" classname="R05RejectNonbooleanPriorityFlag"/>
+  </testsuite>
+  <testsuite name="U03 Reject assignment before triage" id="5bfef915-9266-4076-8bce-ac1fb77fc7d3" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.004">
+    <testcase name="HTTP 409" time="0.004" classname="U03RejectAssignmentBeforeTriage"/>
+    <testcase name="Triage required" time="0.004" classname="U03RejectAssignmentBeforeTriage"/>
+  </testsuite>
+  <testsuite name="U09 Cross-check report denominators" id="052d3c3b-749d-477f-b974-5c9cb52e0729" timestamp="2026-12-23T05:37:57.910Z" tests="5" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 200" time="0.003" classname="U09CrossCheckReportDenominators"/>
+    <testcase name="Total 2, timed 1, missing 1" time="0.003" classname="U09CrossCheckReportDenominators"/>
+    <testcase name="Coverage 50%, compliance 100%" time="0.003" classname="U09CrossCheckReportDenominators"/>
+    <testcase name="One open unassigned" time="0.003" classname="U09CrossCheckReportDenominators"/>
+    <testcase name="Urgent count reconciles" time="0.003" classname="U09CrossCheckReportDenominators"/>
+  </testsuite>
+  <testsuite name="U12 Aggregate reconciles with detailed report" id="9b7733d4-09ab-4558-b4a8-f731d3a27002" timestamp="2026-12-23T05:37:57.910Z" tests="3" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 200" time="0.003" classname="U12AggregateReconcilesWithDetailedReport"/>
+    <testcase name="Two urgent, met 1, missing 1" time="0.003" classname="U12AggregateReconcilesWithDetailedReport"/>
+    <testcase name="Only allowed aggregate fields" time="0.003" classname="U12AggregateReconcilesWithDetailedReport"/>
+  </testsuite>
+  <testsuite name="U07 Viewer blocked from detailed report" id="f4491e7a-fe68-4c3c-8ea6-af5511b2a8a2" timestamp="2026-12-23T05:37:57.910Z" tests="2" failures="0" errors="0" time="0.003">
+    <testcase name="HTTP 403" time="0.003" classname="U07ViewerBlockedFromDetailedReport"/>
+    <testcase name="Report not disclosed" time="0.003" classname="U07ViewerBlockedFromDetailedReport"/>
+  </testsuite>
+</testsuites>

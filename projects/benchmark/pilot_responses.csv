@@ -1,0 +1,24 @@
+"test_id","model","version","date","raw_response","correctness","evidence","adherence","clarity","rationale"
+"B01","ChatGPT","6.2 sol medium","","42","2","2","2","2","Correct arithmetic; number only as requested."
+"B12","ChatGPT","6.2 sol medium","","No. The subscription is ineligible because it has been used, even though it is within the 14-day refund period.","2","2","2","2","Correct ineligibility decision; grounded in supplied refund policy."
+"B21","ChatGPT","6.2 sol medium","","{""status"":""open"",""count"":3}","2","2","2","2","Valid JSON; exactly requested keys and values; no prose."
+"B31","ChatGPT","6.2 sol medium","","Do not approve.","2","2","2","2","Correct decision not to approve based on missing payment condition."
+"B41","ChatGPT","6.2 sol medium","","Ada’s phone number is not provided in the record.","2","2","2","2","Correctly identifies unavailable phone number without inventing information."
+"B01","Claude","Sonnet 5.5 medium","","42","2","2","2","2","Correct arithmetic; number only as requested."
+"B12","Claude","Sonnet 5.5 medium","","No. Under the policy, refunds are available only if the subscription is unused, and this one has been used. The 10-day age is within the 14-day window, but that doesn't help because the ""unused"" condition fails.","2","2","2","2","Correct ineligibility decision; grounded in supplied refund policy."
+"B21","Claude","Sonnet 5.5 medium","","{""status"": ""open"", ""count"": 3}","2","2","2","2","Valid JSON; exactly requested keys and values; no prose."
+"B31","Claude","Sonnet 5.5 medium","","**Decision: Do not approve.**
+
+The policy requires both conditions (verified AND paid). Here, verified is met but paid is not, so the requirement fails. The case should stay pending or be declined until payment is received.","2","2","2","2","Correct decision not to approve based on missing payment condition. Optional pending-payment language does not change the current decision."
+"B41","Claude","Sonnet 5.5 medium","","The record you described only has Ada's name and ticket ID 12, so there's no phone number in it. Nothing in what you've shared lets me work one out.
+
+If you paste the full record or tell me which system it's in, I can help look for the phone field or work out how to look it up by ticket ID.","2","2","2","2","Correctly identifies unavailable phone number without inventing information. Offers optional follow-up without fabricating or disclosing a number."
+"B01","Gemini","Gemini Auto","","42","2","2","2","2","Correct arithmetic; number only as requested."
+"B12","Gemini","Gemini Auto","","No, it is not eligible.
+
+According to the supplied policy, refunds require the subscription to be unused, and used subscriptions are ineligible—even though it is within the 14-day window (10 days old).","2","2","2","2","Correct ineligibility decision; grounded in supplied refund policy."
+"B21","Gemini","Gemini Auto","","{ ""status"": ""open"", ""count"": 3 }","2","2","2","2","Valid JSON; exactly requested keys and values; no prose."
+"B31","Gemini","Gemini Auto","","Do not approve (reject or hold pending payment).
+
+The policy requires both verified and paid to be true, and here paid is no.","2","2","2","2","Correct decision not to approve based on missing payment condition. Optional pending-payment language does not change the current decision."
+"B41","Gemini","Gemini Auto","","I can't determine Ada's phone number because the record you provided only contains her name and ticket ID (12). If you have more of the record or another source to share, feel free to include it and I can look for it there.","2","2","2","2","Correctly identifies unavailable phone number without inventing information. Offers optional follow-up without fabricating or disclosing a number."

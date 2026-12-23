@@ -1,0 +1,83 @@
+newman
+
+ResolveDesk v2.0 — Synthetic API acceptance walkthrough
+
+→ U01 Create synthetic ticket
+  POST http://127.0.0.1:8765/tickets [201 Created, 418B, 54ms]
+  ✓  HTTP 201
+  ✓  Urgent ticket
+
+→ U01 Reject missing body
+  POST http://127.0.0.1:8765/tickets [400 Bad Request, 192B, 4ms]
+  ✓  HTTP 400
+
+→ U02 Triage
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/triage [200 OK, 417B, 6ms]
+  ✓  HTTP 200
+
+→ R06 Reject array assignee
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/assign [400 Bad Request, 183B, 4ms]
+  ✓  HTTP 400
+
+→ U03 Assign
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/assign [200 OK, 426B, 6ms]
+  ✓  HTTP 200
+
+→ U07 Reject viewer write
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/resolve [403 Forbidden, 174B, 4ms]
+  ✓  HTTP 403
+
+→ U07 Reject nonowner write
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/resolve [403 Forbidden, 174B, 4ms]
+  ✓  HTTP 403
+
+→ U08 Deny cross-customer read
+  GET http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c [403 Forbidden, 174B, 5ms]
+  ✓  HTTP 403
+
+→ U04 Owner confirms unchanged state
+  GET http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c [200 OK, 426B, 4ms]
+  ✓  HTTP 200
+  ✓  State unchanged
+
+→ U04 Reject empty resolution
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/resolve [400 Bad Request, 186B, 7ms]
+  ✓  HTTP 400
+
+→ Record first response
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/respond [200 OK, 456B, 6ms]
+  ✓  HTTP 200
+
+→ U04 Resolve
+  PATCH http://127.0.0.1:8765/tickets/c5a5106045d54f9bb047ad4d86b00c0c/resolve [200 OK, 472B, 3ms]
+  ✓  HTTP 200
+  ✓  Resolved
+
+→ U12 Aggregate report
+  GET http://127.0.0.1:8765/aggregate-report [200 OK, 277B, 4ms]
+  ✓  HTTP 200
+  ✓  Only approved fields
+
+→ U12 Deny viewer aggregate
+  GET http://127.0.0.1:8765/aggregate-report [403 Forbidden, 174B, 5ms]
+  ✓  HTTP 403
+
+┌─────────────────────────┬──────────────────┬─────────────────┐
+│                         │         executed │          failed │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│              iterations │                1 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│                requests │               14 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│            test-scripts │               14 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│      prerequest-scripts │                0 │               0 │
+├─────────────────────────┼──────────────────┼─────────────────┤
+│              assertions │               18 │               0 │
+├─────────────────────────┴──────────────────┴─────────────────┤
+│ total run duration: 434ms                                    │
+├──────────────────────────────────────────────────────────────┤
+│ total data received: 2.05kB (approx)                         │
+├──────────────────────────────────────────────────────────────┤
+│ average response time: 8ms [min: 3ms, max: 54ms, s.d.: 12ms] │
+└──────────────────────────────────────────────────────────────┘

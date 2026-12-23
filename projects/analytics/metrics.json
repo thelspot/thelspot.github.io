@@ -1,0 +1,37 @@
+{
+  "tickets": 240,
+  "valid": 222,
+  "missing": 18,
+  "met": 127,
+  "rate": 57.2,
+  "median": 394.5,
+  "groups": [
+    {
+      "priority": "urgent",
+      "tickets": 28,
+      "valid": 26,
+      "missing": 2,
+      "met": 18,
+      "rate": 69.2,
+      "median": 49.5
+    },
+    {
+      "priority": "high",
+      "tickets": 79,
+      "valid": 74,
+      "missing": 5,
+      "met": 45,
+      "rate": 60.8,
+      "median": 206.0
+    },
+    {
+      "priority": "normal",
+      "tickets": 133,
+      "valid": 122,
+      "missing": 11,
+      "met": 64,
+      "rate": 52.5,
+      "median": 1414.0
+    }
+  ]
+}

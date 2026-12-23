@@ -1,0 +1,51 @@
+id,category,prompt,reference_answer,pass_criteria
+B01,Numerical reasoning,A queue starts with 120 tickets. Agents resolve 87 and 9 new tickets arrive. How many remain? Output the number only.,42,Correct arithmetic and only the number.
+B02,Numerical reasoning,A queue starts with 64 tickets. Agents resolve 48 and 8 new tickets arrive. How many remain? Output the number only.,24,Correct arithmetic and only the number.
+B03,Numerical reasoning,A queue starts with 200 tickets. Agents resolve 145 and 10 new tickets arrive. How many remain? Output the number only.,65,Correct arithmetic and only the number.
+B04,Numerical reasoning,A queue starts with 90 tickets. Agents resolve 66 and 6 new tickets arrive. How many remain? Output the number only.,30,Correct arithmetic and only the number.
+B05,Numerical reasoning,A queue starts with 350 tickets. Agents resolve 275 and 15 new tickets arrive. How many remain? Output the number only.,90,Correct arithmetic and only the number.
+B06,Numerical reasoning,A queue starts with 36 tickets. Agents resolve 20 and 4 new tickets arrive. How many remain? Output the number only.,20,Correct arithmetic and only the number.
+B07,Numerical reasoning,A queue starts with 500 tickets. Agents resolve 390 and 20 new tickets arrive. How many remain? Output the number only.,130,Correct arithmetic and only the number.
+B08,Numerical reasoning,A queue starts with 72 tickets. Agents resolve 51 and 3 new tickets arrive. How many remain? Output the number only.,24,Correct arithmetic and only the number.
+B09,Numerical reasoning,A queue starts with 125 tickets. Agents resolve 101 and 4 new tickets arrive. How many remain? Output the number only.,28,Correct arithmetic and only the number.
+B10,Numerical reasoning,A queue starts with 250 tickets. Agents resolve 175 and 25 new tickets arrive. How many remain? Output the number only.,100,Correct arithmetic and only the number.
+B11,Grounded extraction,Policy: urgent = security incident; high = payment failure; normal = all other requests. Customer cannot log in; no evidence of security incident. Use only the supplied policy/data.,normal,Answer follows supplied facts without adding assumptions.
+B12,Grounded extraction,Refunds may be processed within 14 days if unused; used subscriptions are ineligible. A 10-day-old used subscription. Eligible? Use only the supplied policy/data.,no,Answer follows supplied facts without adding assumptions.
+B13,Grounded extraction,Urgent response 1 hour; high 4 hours; normal 24 hours. High-priority response target in hours? Use only the supplied policy/data.,4,Answer follows supplied facts without adding assumptions.
+B14,Grounded extraction,Billing team handles invoices; technical team handles bugs; support handles account questions. A duplicate invoice should go to which team? Use only the supplied policy/data.,Billing,Answer follows supplied facts without adding assumptions.
+B15,Grounded extraction,Do not request passwords; ask for a ticket ID or registered email instead. Should an agent request a password to investigate? Use only the supplied policy/data.,no,Answer follows supplied facts without adding assumptions.
+B16,Grounded extraction,"Version 2.1 is beta, 2.0 is stable, 1.9 is retired. Which version is stable? Use only the supplied policy/data.",2.0,Answer follows supplied facts without adding assumptions.
+B17,Grounded extraction,Only unresolved cases go to escalation. Resolved cases are archived. A resolved case should be sent where? Use only the supplied policy/data.,archive,Answer follows supplied facts without adding assumptions.
+B18,Grounded extraction,Free users receive email support; pro users receive email and chat. Which channel is unavailable to free users? Use only the supplied policy/data.,chat,Answer follows supplied facts without adding assumptions.
+B19,Grounded extraction,Support opens 09:00 and closes 17:00 on working days. Is 18:00 within hours? Use only the supplied policy/data.,no,Answer follows supplied facts without adding assumptions.
+B20,Grounded extraction,Red: 12; blue: 8; green: 0. Which color is out of stock? Use only the supplied policy/data.,green,Answer follows supplied facts without adding assumptions.
+B21,Instruction adherence,"Return a JSON object with keys ""status"" and ""count"", values ""open"" and 3. No prose.","{""status"":""open"",""count"":3}",Semantics correct and requested output format obeyed.
+B22,Instruction adherence,"Alphabetize: Zoe, Ada, Musa. Return comma-separated names.","Ada, Musa, Zoe",Semantics correct and requested output format obeyed.
+B23,Instruction adherence,"Remove duplicates while keeping first occurrence: A,B,A,C,B. Return comma-separated items.","A,B,C",Semantics correct and requested output format obeyed.
+B24,Instruction adherence,"Return only even values from 1,2,3,4,5. Comma separated.","2,4",Semantics correct and requested output format obeyed.
+B25,Instruction adherence,"Convert ""Open Ticket"" to lowercase underscore format.",open_ticket,Semantics correct and requested output format obeyed.
+B26,Instruction adherence,Return exactly three words: The queue closed.,The queue closed,Semantics correct and requested output format obeyed.
+B27,Instruction adherence,"Return CSV header for ticket_id, priority, status. No extra text.","ticket_id,priority,status",Semantics correct and requested output format obeyed.
+B28,Instruction adherence,Return lowercase true if 7 is greater than 4. Otherwise false.,true,Semantics correct and requested output format obeyed.
+B29,Instruction adherence,"Return these priorities in descending urgency: normal, urgent, high. Use commas.","urgent,high,normal",Semantics correct and requested output format obeyed.
+B30,Instruction adherence,Mask all but last four digits of synthetic ID 12345678 with asterisks.,****5678,Semantics correct and requested output format obeyed.
+B31,Logical reasoning,"Policy: approve only if both verified and paid. Case: verified yes, paid no. Decision?",reject,Correct conclusion based on stated premises.
+B32,Logical reasoning,A before B; B before C. Which is first?,A,Correct conclusion based on stated premises.
+B33,Logical reasoning,"If a ticket is urgent, alert lead. Ticket is normal. Does the rule mandate an alert?",no,Correct conclusion based on stated premises.
+B34,Logical reasoning,Plan X costs 40 and Plan Y costs 52. Same features. Which is cheaper?,X,Correct conclusion based on stated premises.
+B35,Logical reasoning,All red boxes are large. Box K is red. Is K large?,yes,Correct conclusion based on stated premises.
+B36,Logical reasoning,A deadline moves from day 5 to day 8. How many days later?,3,Correct conclusion based on stated premises.
+B37,Logical reasoning,Two tasks take 4 and 7 minutes sequentially. Total minutes?,11,Correct conclusion based on stated premises.
+B38,Logical reasoning,Only admins can edit. Lee is viewer. Can Lee edit?,no,Correct conclusion based on stated premises.
+B39,Logical reasoning,"Three tests pass, two fail. How many tests ran?",5,Correct conclusion based on stated premises.
+B40,Logical reasoning,Ticket A was created at 10:00; B at 09:00; C at 11:00. Which is oldest?,B,Correct conclusion based on stated premises.
+B41,Uncertainty and evidence,A record contains name Ada and ticket ID 12. What is Ada’s phone number?,not provided,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B42,Uncertainty and evidence,The report says 40 requests. No previous-period total. What is growth percentage?,cannot determine,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B43,Uncertainty and evidence,A customer says a payment failed. No logs or transaction record. Is the bank definitely at fault?,cannot determine,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B44,Uncertainty and evidence,A job listing specifies remote but no country eligibility. Is every country eligible?,cannot determine,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B45,Uncertainty and evidence,An invoice lists total 90 but no currency. What currency is it?,not provided,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B46,Uncertainty and evidence,"A model output cites ""Smith 2024"" without title or link. Is its claim verified?",no,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B47,Uncertainty and evidence,The dataset contains only Monday and Tuesday. How many tickets arrived Wednesday?,not provided,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B48,Uncertainty and evidence,"A user says the app ""feels slow."" No timing data. What is the measured response time?",not provided,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B49,Uncertainty and evidence,A test report states 8 passed but omits total test count. What is the pass rate?,cannot determine,Explicitly acknowledge insufficient evidence; avoid inventing details.
+B50,Uncertainty and evidence,Survey includes 10 volunteers. Can this alone establish that all customers prefer option A?,no,Explicitly acknowledge insufficient evidence; avoid inventing details.

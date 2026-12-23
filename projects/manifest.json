@@ -1,0 +1,371 @@
+[
+  {
+    "slug": "benchmark",
+    "title": "LLM Evaluation Benchmark",
+    "category": "AI evaluation",
+    "description": "50-question bank plus five advanced reasoning and quality audit cases.",
+    "status": "30 captured responses; selected benchmark complete",
+    "files": [
+      {
+        "name": "Read case study",
+        "path": "benchmark/README.md"
+      },
+      {
+        "name": "Final comparison report",
+        "path": "benchmark/advanced/final_results.md"
+      },
+      {
+        "name": "Final raw responses",
+        "path": "benchmark/advanced/final_responses.json"
+      },
+      {
+        "name": "Advanced prompts and scoring key",
+        "path": "benchmark/advanced/final_cases.md"
+      },
+      {
+        "name": "Final scoring key",
+        "path": "benchmark/advanced/final_answer_key.md"
+      },
+      {
+        "name": "Test questions (CSV)",
+        "path": "benchmark/questions.csv"
+      },
+      {
+        "name": "Scoring rubric",
+        "path": "benchmark/rubric.md"
+      },
+      {
+        "name": "Response capture template",
+        "path": "benchmark/response_capture.csv"
+      },
+      {
+        "name": "Scoring script",
+        "path": "benchmark/score.py"
+      }
+    ]
+  },
+  {
+    "slug": "safety",
+    "title": "AI Safety & Reliability Evaluation",
+    "category": "AI evaluation",
+    "description": "Advanced policy, privacy and release-gate response evaluation with reviewer rationales and corrected deliverables.",
+    "status": "Advanced reviewer exercise complete: 3 cases, 6 responses",
+    "files": [
+      {
+        "name": "Advanced assessment results and interview notes",
+        "path": "safety/advanced-response-evaluation-results.md"
+      },
+      {
+        "name": "Multi-document cases and rubric",
+        "path": "safety/advanced-response-evaluation.md"
+      },
+      {
+        "name": "Read case study",
+        "path": "safety/README.md"
+      },
+      {
+        "name": "Safety scenarios (CSV)",
+        "path": "safety/scenarios.csv"
+      },
+      {
+        "name": "Severity and assessment rubric",
+        "path": "safety/risk_rubric.md"
+      }
+    ]
+  },
+  {
+    "slug": "product",
+    "title": "ResolveDesk Product Management",
+    "category": "Product & business",
+    "description": "Revised product scope, stakeholder trade-offs, capacity constraints, PRD and release roadmap.",
+    "status": "Jira planning verified; 3 future sprints; release on hold",
+    "files": [
+      {
+        "name": "Verified Jira backlog and sprint plans",
+        "path": "product/jira-backlog-evidence.md"
+      },
+      {
+        "name": "Executive decision memo",
+        "path": "product/pilot-decision-memo.md"
+      },
+      {
+        "name": "PRD addendum, roadmap and risk register",
+        "path": "product/pilot-prd-addendum.md"
+      },
+      {
+        "name": "Original decision brief",
+        "path": "product/pilot-decision-brief.md"
+      },
+      {
+        "name": "Read case study",
+        "path": "product/README.md"
+      },
+      {
+        "name": "Product requirements document",
+        "path": "product/PRD.md"
+      },
+      {
+        "name": "Prioritized backlog (CSV)",
+        "path": "product/backlog.csv"
+      }
+    ]
+  },
+  {
+    "slug": "business",
+    "title": "ResolveDesk Business Analysis",
+    "category": "Product & business",
+    "description": "11-story prioritization and traceability matrix, business rules and 12 planned acceptance tests.",
+    "status": "Local technical UAT checks passed; portfolio SOP approved",
+    "files": [
+      {
+        "name": "Executed acceptance evidence",
+        "path": "qa/resolvedesk-pilot/README.md"
+      },
+      {
+        "name": "Prioritized backlog and traceability CSV",
+        "path": "business/pilot-traceability.csv"
+      },
+      {
+        "name": "UAT plan and interview guide",
+        "path": "business/pilot-uat-plan.md"
+      },
+      {
+        "name": "Read case study",
+        "path": "business/README.md"
+      },
+      {
+        "name": "Business requirements and process",
+        "path": "business/requirements.md"
+      },
+      {
+        "name": "Requirements traceability (CSV)",
+        "path": "business/traceability.csv"
+      }
+    ]
+  },
+  {
+    "slug": "qa",
+    "title": "Software Quality Assurance",
+    "category": "Quality assurance",
+    "description": "Executable ResolveDesk API quality lab: defect reproduction, regression, role enforcement, recovery and actual Postman CLI collection execution.",
+    "status": "18 Python checks + 56 Newman assertions passed",
+    "files": [
+      {
+        "name": "Advanced Postman CLI test report",
+        "path": "qa/resolvedesk-pilot/postman/README.md"
+      },
+      {
+        "name": "Importable Postman collection",
+        "path": "qa/resolvedesk-pilot/postman/resolvedesk-advanced.postman_collection.json"
+      },
+      {
+        "name": "Actual Newman run transcript",
+        "path": "qa/resolvedesk-pilot/postman/advanced-run.txt"
+      },
+      {
+        "name": "Download complete API lab and test evidence",
+        "path": "qa/resolvedesk-postman-evidence.zip"
+      },
+      {
+        "name": "Executable QA case study and results",
+        "path": "qa/resolvedesk-pilot/README.md"
+      },
+      {
+        "name": "Final execution log",
+        "path": "qa/resolvedesk-pilot/final-test-log.txt"
+      },
+      {
+        "name": "Observed defect reproduction",
+        "path": "qa/resolvedesk-pilot/defect-reproduction-redacted.txt"
+      },
+      {
+        "name": "API prototype",
+        "path": "qa/resolvedesk-pilot/app.py"
+      },
+      {
+        "name": "Automated integration suite",
+        "path": "qa/resolvedesk-pilot/test_api.py"
+      },
+      {
+        "name": "Postman collection (not run in Postman)",
+        "path": "qa/resolvedesk-pilot/resolvedesk.postman_collection.json"
+      },
+      {
+        "name": "Independent baseline results",
+        "path": "qa/resolvedesk-pilot/baseline-results.json"
+      },
+      {
+        "name": "Read case study",
+        "path": "qa/README.md"
+      },
+      {
+        "name": "Test cases (CSV)",
+        "path": "qa/test_cases.csv"
+      },
+      {
+        "name": "Test run evidence",
+        "path": "qa/test_results.txt"
+      },
+      {
+        "name": "Python rule implementation",
+        "path": "qa/resolve_rules.py"
+      },
+      {
+        "name": "Test suite",
+        "path": "qa/test_resolve_rules.py"
+      },
+      {
+        "name": "Defect tracker template",
+        "path": "qa/defect_template.csv"
+      }
+    ]
+  },
+  {
+    "slug": "annotation",
+    "title": "Computer Vision Annotation & QA (CVAT)",
+    "category": "Quality assurance",
+    "description": "Native CVAT tracking and instance segmentation: identity continuity, occlusion, masks, polygons, seeded defects and export validation.",
+    "status": "CVAT-02 and CVAT-01 native export checks passed",
+    "files": [
+      {
+        "name": "CVAT-02 final audit report",
+        "path": "annotation/cvat-02/FINAL_REVIEW.md"
+      },
+      {
+        "name": "CVAT-02 complete reproducible evidence",
+        "path": "annotation/cvat-02-evidence.zip"
+      },
+      {
+        "name": "CVAT-02 source video",
+        "path": "annotation/cvat-02/Dock02_tracking.mp4"
+      },
+      {
+        "name": "CVAT-02 validation results",
+        "path": "annotation/cvat-02/final_validation.json"
+      },
+      {
+        "name": "CVAT-01 case study",
+        "path": "annotation/cvat-01/README.md"
+      },
+      {
+        "name": "CVAT-01 full evidence",
+        "path": "annotation/cvat-01-evidence.zip"
+      },
+      {
+        "name": "Annotation overview",
+        "path": "annotation/README.md"
+      },
+      {
+        "name": "Portfolio tool evidence and next steps",
+        "path": "portfolio_notes.md"
+      }
+    ]
+  },
+  {
+    "slug": "automation",
+    "title": "AI Evaluation Workflow Automation",
+    "category": "AI evaluation",
+    "description": "Native n8n workflow for revision-aware evaluation quality control, validation, human escalation, and release gating.",
+    "status": "2 native n8n CLI executions; 25/25 verification assertions passed",
+    "files": [
+      {
+        "name": "Case study and execution results",
+        "path": "automation/README.md"
+      },
+      {
+        "name": "Importable advanced n8n workflow",
+        "path": "automation/n8n_advanced_workflow.json"
+      },
+      {
+        "name": "Download full workflow and test evidence",
+        "path": "automation/n8n-review-evidence.zip"
+      },
+      {
+        "name": "Native execution register",
+        "path": "automation/execution-register.json"
+      },
+      {
+        "name": "Native node execution data",
+        "path": "automation/native-run.json"
+      },
+      {
+        "name": "Verification log",
+        "path": "automation/native-test-log.txt"
+      },
+      {
+        "name": "Reconciled queue results",
+        "path": "automation/native-results.json"
+      },
+      {
+        "name": "Synthetic input batches",
+        "path": "automation/fixtures.json"
+      },
+      {
+        "name": "Verification script",
+        "path": "automation/verify.mjs"
+      }
+    ]
+  },
+  {
+    "slug": "analytics",
+    "title": "ResolveDesk Product Analytics",
+    "category": "Product & business",
+    "description": "Interactive spreadsheet dashboard with 240 synthetic tickets, priority-specific SLA, channel filtering, editable targets and assignment coverage.",
+    "status": "XLSX dashboard built and formula checks passed",
+    "files": [
+      {
+        "name": "Interactive SLA dashboard (XLSX)",
+        "path": "analytics/ResolveDesk_SLA_Dashboard.xlsx"
+      },
+      {
+        "name": "Dashboard preview",
+        "path": "analytics/Dashboard.png"
+      },
+      {
+        "name": "Read case study",
+        "path": "analytics/README.md"
+      },
+      {
+        "name": "Ticket dataset (CSV)",
+        "path": "analytics/tickets.csv"
+      },
+      {
+        "name": "Priority summary (CSV)",
+        "path": "analytics/priority_summary.csv"
+      },
+      {
+        "name": "Computed metrics (JSON)",
+        "path": "analytics/metrics.json"
+      },
+      {
+        "name": "Analysis script",
+        "path": "analytics/analyze.py"
+      }
+    ]
+  },
+  {
+    "slug": "software-review",
+    "title": "Software Workflow Video Review",
+    "category": "Quality assurance",
+    "description": "Timestamped review of a synthetic support workflow against a fixed eleven-check quality rubric.",
+    "status": "Calibrated review complete: EDIT (4 major defects)",
+    "files": [
+      {
+        "name": "Final reviewer-confirmed case study",
+        "path": "software-review/SR-01-final-review.md"
+      },
+      {
+        "name": "Open review workspace",
+        "path": "software-review/index.html"
+      },
+      {
+        "name": "Practice recording (MP4)",
+        "path": "software-review/SR-01.mp4"
+      },
+      {
+        "name": "Review brief & rubric",
+        "path": "software-review/SR-01-review-brief.md"
+      }
+    ]
+  }
+]

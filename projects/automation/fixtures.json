@@ -1,0 +1,276 @@
+[
+  {
+    "batch_id": "mixed",
+    "rows": [
+      {
+        "review_id": "Q01",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q02",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 1,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q03",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "critical",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q04",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "unknown"
+      },
+      {
+        "review_id": "Q05",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 3,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q06",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q06",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q07",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q07",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 2,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q08",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 0,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q08",
+        "revision": 2,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q09",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 1,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q10",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "missing"
+      },
+      {
+        "review_id": "Q11",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": " ",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q12",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 0,
+        "clarity": 1,
+        "severity": "major",
+        "evidence_state": "unknown"
+      },
+      {
+        "review_id": "Q13",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q14",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1.5,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q15",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "unrecognized",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "Q16",
+        "revision": 0,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      }
+    ]
+  },
+  {
+    "batch_id": "clean",
+    "rows": [
+      {
+        "review_id": "C01",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "C02",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 2,
+        "severity": "none",
+        "evidence_state": "verified"
+      },
+      {
+        "review_id": "C03",
+        "revision": 1,
+        "model": "synthetic-model",
+        "raw_response": "Fictional evaluation response",
+        "correctness": 2,
+        "evidence": 2,
+        "adherence": 2,
+        "clarity": 1,
+        "severity": "minor",
+        "evidence_state": "verified"
+      }
+    ]
+  }
+]

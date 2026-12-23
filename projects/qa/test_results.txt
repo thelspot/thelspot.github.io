@@ -1,0 +1,18 @@
+test_agent (__main__.Rules.test_agent) ... ok
+test_billing (__main__.Rules.test_billing) ... ok
+test_high_edge (__main__.Rules.test_high_edge) ... ok
+test_invalid_transition (__main__.Rules.test_invalid_transition) ... ok
+test_missing (__main__.Rules.test_missing) ... ok
+test_negative (__main__.Rules.test_negative) ... ok
+test_normal_edge (__main__.Rules.test_normal_edge) ... ok
+test_other (__main__.Rules.test_other) ... ok
+test_reopen (__main__.Rules.test_reopen) ... ok
+test_security (__main__.Rules.test_security) ... ok
+test_urgent_edge (__main__.Rules.test_urgent_edge) ... ok
+test_viewer (__main__.Rules.test_viewer) ... ok
+test_viewer_transition (__main__.Rules.test_viewer_transition) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.001s
+
+OK

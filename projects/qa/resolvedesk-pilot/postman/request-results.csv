@@ -1,0 +1,29 @@
+request,method,status,assertions,passed,failed
+U01 Create synthetic ticket,POST,201,2,2,0
+U01 Reject missing body,POST,400,1,1,0
+U02 Triage,PATCH,200,2,2,0
+R06 Reject array assignee,PATCH,400,2,2,0
+U03 Assign,PATCH,200,2,2,0
+U07 Reject viewer write,PATCH,403,1,1,0
+U07 Reject nonowner write,PATCH,403,1,1,0
+U08 Deny cross-customer read,GET,403,1,1,0
+U04 Owner confirms unchanged state,GET,200,3,3,0
+U04 Reject empty resolution,PATCH,400,1,1,0
+Record first response,PATCH,200,2,2,0
+R03 Repeat response remains idempotent,PATCH,200,2,2,0
+U04 Resolve,PATCH,200,2,2,0
+U12 Aggregate report,GET,200,2,2,0
+U12 Deny viewer aggregate,GET,403,1,1,0
+R04 Reject terminal-state re-resolution,PATCH,409,2,2,0
+R04 Read back terminal state,GET,200,3,3,0
+R02 Missing authorization,GET,401,2,2,0
+R02 Forged demo token,GET,401,2,2,0
+U03 Create separate unassigned urgent ticket,POST,201,2,2,0
+U03 Lead warning for unassigned urgent,GET,200,2,2,0
+U08 Alice list is scoped,GET,200,2,2,0
+U08 Bob cannot read Alice resolved ticket,GET,403,2,2,0
+R05 Reject nonboolean priority flag,POST,400,2,2,0
+U03 Reject assignment before triage,PATCH,409,2,2,0
+U09 Cross-check report denominators,GET,200,5,5,0
+U12 Aggregate reconciles with detailed report,GET,200,3,3,0
+U07 Viewer blocked from detailed report,GET,403,2,2,0

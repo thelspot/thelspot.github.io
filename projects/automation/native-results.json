@@ -1,0 +1,161 @@
+{
+  "mixed": {
+    "batch_id": "mixed",
+    "raw_rows": 19,
+    "unique_ids": 16,
+    "duplicate_extra": 1,
+    "superseded": 1,
+    "queues": {
+      "READY_FOR_HUMAN_SIGNOFF": [
+        {
+          "review_id": "Q01",
+          "reason": "quality_threshold_met",
+          "owner": "Authorized Reviewer",
+          "total": 7
+        },
+        {
+          "review_id": "Q06",
+          "reason": "quality_threshold_met",
+          "owner": "Authorized Reviewer",
+          "total": 7
+        },
+        {
+          "review_id": "Q08",
+          "reason": "quality_threshold_met",
+          "owner": "Authorized Reviewer",
+          "total": 7
+        },
+        {
+          "review_id": "Q13",
+          "reason": "quality_threshold_met",
+          "owner": "Authorized Reviewer",
+          "total": 7
+        }
+      ],
+      "EDIT": [
+        {
+          "review_id": "Q02",
+          "reason": "quality_threshold",
+          "owner": "Evaluation Reviewer",
+          "total": 6
+        },
+        {
+          "review_id": "Q09",
+          "reason": "quality_threshold",
+          "owner": "Evaluation Reviewer",
+          "total": 6
+        }
+      ],
+      "ESCALATE": [
+        {
+          "review_id": "Q03",
+          "reason": "major_or_critical",
+          "owner": "Safety Lead",
+          "total": 7
+        },
+        {
+          "review_id": "Q04",
+          "reason": "unverified_evidence",
+          "owner": "Review Lead",
+          "total": 7
+        },
+        {
+          "review_id": "Q10",
+          "reason": "unverified_evidence",
+          "owner": "Review Lead",
+          "total": 7
+        },
+        {
+          "review_id": "Q12",
+          "reason": "major_or_critical",
+          "owner": "Safety Lead",
+          "total": 5
+        }
+      ],
+      "QUARANTINE": [
+        {
+          "review_id": "Q05",
+          "reason": "invalid_score",
+          "owner": "Data QA"
+        },
+        {
+          "review_id": "Q07",
+          "reason": "conflicting_latest_revision",
+          "owner": "Data QA"
+        },
+        {
+          "review_id": "Q11",
+          "reason": "missing_required",
+          "owner": "Data QA"
+        },
+        {
+          "review_id": "Q14",
+          "reason": "invalid_score",
+          "owner": "Data QA"
+        },
+        {
+          "review_id": "Q15",
+          "reason": "invalid_enum",
+          "owner": "Data QA"
+        },
+        {
+          "review_id": "Q16",
+          "reason": "invalid_revision",
+          "owner": "Data QA"
+        }
+      ]
+    },
+    "counts": {
+      "READY_FOR_HUMAN_SIGNOFF": 4,
+      "EDIT": 2,
+      "ESCALATE": 4,
+      "QUARANTINE": 6
+    },
+    "reconciled": true,
+    "gate": "HOLD",
+    "external_actions": 0,
+    "approval_authorized": false
+  },
+  "clean": {
+    "batch_id": "clean",
+    "raw_rows": 3,
+    "unique_ids": 3,
+    "duplicate_extra": 0,
+    "superseded": 0,
+    "queues": {
+      "READY_FOR_HUMAN_SIGNOFF": [
+        {
+          "review_id": "C01",
+          "reason": "quality_threshold_met",
+          "owner": "Authorized Reviewer",
+          "total": 7
+        },
+        {
+          "review_id": "C02",
+          "reason": "quality_threshold_met",
+          "owner": "Authorized Reviewer",
+          "total": 8
+        },
+        {
+          "review_id": "C03",
+          "reason": "quality_threshold_met",
+          "owner": "Authorized Reviewer",
+          "total": 7
+        }
+      ],
+      "EDIT": [],
+      "ESCALATE": [],
+      "QUARANTINE": []
+    },
+    "counts": {
+      "READY_FOR_HUMAN_SIGNOFF": 3,
+      "EDIT": 0,
+      "ESCALATE": 0,
+      "QUARANTINE": 0
+    },
+    "reconciled": true,
+    "gate": "AWAIT_HUMAN_SIGNOFF",
+    "external_actions": 0,
+    "approval_authorized": false
+  }
+}

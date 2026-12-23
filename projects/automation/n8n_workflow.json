@@ -1,0 +1,70 @@
+{
+  "name": "Evaluation record validator (prototype)",
+  "nodes": [
+    {
+      "parameters": {},
+      "id": "start",
+      "name": "Manual Trigger",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        0,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "return [{json:{test_id:'DEMO',model:'synthetic-fixture',raw_response:'Example',correctness:2,evidence:2,adherence:2,clarity:2}}];"
+      },
+      "id": "fixture",
+      "name": "Synthetic Fixture",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        240,
+        0
+      ]
+    },
+    {
+      "parameters": {
+        "jsCode": "function score(item) {\n  const keys=['correctness','evidence','adherence','clarity'];\n  if (!item.test_id || !item.model || typeof item.raw_response !== 'string' || !item.raw_response.trim())\n    return {...item, valid:false, reason:'Missing required record values'};\n  if (keys.some(k=>!Number.isInteger(item[k]) || item[k]<0 || item[k]>2))\n    return {...item, valid:false, reason:'Scores must be integers from 0 to 2'};\n  const total=keys.reduce((s,k)=>s+item[k],0);\n  return {...item, valid:true, total, pass:item.correctness===2 && item.adherence===2 && total>=7};\n}\nreturn $input.all().map(item=>({json:score(item.json)}));\n"
+      },
+      "id": "validate",
+      "name": "Validate and Score",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        480,
+        0
+      ]
+    }
+  ],
+  "connections": {
+    "Manual Trigger": {
+      "main": [
+        [
+          {
+            "node": "Synthetic Fixture",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Synthetic Fixture": {
+      "main": [
+        [
+          {
+            "node": "Validate and Score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "active": false
+}

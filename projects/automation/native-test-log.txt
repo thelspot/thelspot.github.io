@@ -1,0 +1,27 @@
+Source: native n8n run data
+PASS both batches present
+PASS mixed source row count
+PASS unique ids
+PASS identical repeat deduplicated
+PASS old revision superseded
+PASS READY_FOR_HUMAN_SIGNOFF exact membership
+PASS EDIT exact membership
+PASS ESCALATE exact membership
+PASS QUARANTINE exact membership
+PASS mixed counts
+PASS conflict fail closed
+PASS latest revision used
+PASS severity precedence
+PASS mixed batch hold
+PASS clean source count
+PASS clean routing
+PASS clean batch awaits human
+PASS mixed reconciliation
+PASS mixed no autonomous approval
+PASS mixed no external side effects
+PASS mixed no raw response published
+PASS clean reconciliation
+PASS clean no autonomous approval
+PASS clean no external side effects
+PASS clean no raw response published
+25 assertions passed

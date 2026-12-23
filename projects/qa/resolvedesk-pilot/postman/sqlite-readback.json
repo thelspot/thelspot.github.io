@@ -1,0 +1,20 @@
+{
+  "ticket_states": {
+    "new": 1,
+    "resolved": 1
+  },
+  "audit_actions": {
+    "aggregate_report_access": 2,
+    "assignee": 1,
+    "create": 2,
+    "denied:GET:/aggregate-report": 1,
+    "denied:GET:/report": 1,
+    "denied:GET:/tickets/3c37d056506c40a4b0e2076027b109e7": 2,
+    "denied:PATCH:/tickets/3c37d056506c40a4b0e2076027b109e7/resolve": 2,
+    "first_response": 1,
+    "resolution": 1,
+    "state": 3
+  },
+  "one_first_response_event": true,
+  "source": "local SQLite readback after actual Newman execution"
+}

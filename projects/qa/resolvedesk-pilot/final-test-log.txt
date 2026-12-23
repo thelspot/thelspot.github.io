@@ -1,0 +1,23 @@
+test_R01_unknown_priority_and_negative (__main__.Acceptance.test_R01_unknown_priority_and_negative) ... ok
+test_R02_untrusted_role_override (__main__.Acceptance.test_R02_untrusted_role_override) ... ok
+test_R03_idempotent_first_response (__main__.Acceptance.test_R03_idempotent_first_response) ... ok
+test_R04_terminal_and_deferred (__main__.Acceptance.test_R04_terminal_and_deferred) ... ok
+test_R05_validations (__main__.Acceptance.test_R05_validations) ... ok
+test_R06_malformed_assignee_type (__main__.Acceptance.test_R06_malformed_assignee_type) ... ok
+test_U01_intake (__main__.Acceptance.test_U01_intake) ... ok
+test_U02_triage (__main__.Acceptance.test_U02_triage) ... ok
+test_U03_queue_escalation (__main__.Acceptance.test_U03_queue_escalation) ... ok
+test_U04_resolution (__main__.Acceptance.test_U04_resolution) ... ok
+test_U05_sla_boundary (__main__.Acceptance.test_U05_sla_boundary) ... ok
+test_U06_unanswered_warning (__main__.Acceptance.test_U06_unanswered_warning) ... ok
+test_U07_negative_write (__main__.Acceptance.test_U07_negative_write) ... ok
+test_U08_cross_customer (__main__.Acceptance.test_U08_cross_customer) ... ok
+test_U09_metrics (__main__.Acceptance.test_U09_metrics) ... ok
+test_U10_assignment_empty (__main__.Acceptance.test_U10_assignment_empty) ... ok
+test_U11_restore (__main__.Acceptance.test_U11_restore) ... ok
+test_U12_aggregate_workaround (__main__.Acceptance.test_U12_aggregate_workaround) ... ok
+
+----------------------------------------------------------------------
+Ran 18 tests in 9.668s
+
+OK

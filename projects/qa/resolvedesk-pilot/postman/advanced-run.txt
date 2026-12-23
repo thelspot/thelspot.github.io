@@ -1,0 +1,163 @@
+newman
+
+ResolveDesk v2.0 — Advanced API Acceptance & Regression
+
+→ U01 Create synthetic ticket
+  POST http://127.0.0.1:8765/tickets [201 Created, 418B, 29ms]
+  ✓  HTTP 201
+  ✓  Urgent ticket
+
+→ U01 Reject missing body
+  POST http://127.0.0.1:8765/tickets [400 Bad Request, 192B, 5ms]
+  ✓  HTTP 400
+
+→ U02 Triage
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/triage [200 OK, 417B, 7ms]
+  ✓  HTTP 200
+  ✓  Urgent precedence and triaged state
+
+→ R06 Reject array assignee
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/assign [400 Bad Request, 183B, 3ms]
+  ✓  HTTP 400
+  ✓  Precise validation error
+
+→ U03 Assign
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/assign [200 OK, 426B, 3ms]
+  ✓  HTTP 200
+  ✓  Assigned agent and state
+
+→ U07 Reject viewer write
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/resolve [403 Forbidden, 174B, 3ms]
+  ✓  HTTP 403
+
+→ U07 Reject nonowner write
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/resolve [403 Forbidden, 174B, 4ms]
+  ✓  HTTP 403
+
+→ U08 Deny cross-customer read
+  GET http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7 [403 Forbidden, 174B, 4ms]
+  ✓  HTTP 403
+
+→ U04 Owner confirms unchanged state
+  GET http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7 [200 OK, 426B, 3ms]
+  ✓  HTTP 200
+  ✓  State unchanged
+  ✓  Rejected writes left assignment and resolution unchanged
+
+→ U04 Reject empty resolution
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/resolve [400 Bad Request, 186B, 3ms]
+  ✓  HTTP 400
+
+→ Record first response
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/respond [200 OK, 456B, 3ms]
+  ✓  HTTP 200
+  ✓  First-response timestamp recorded
+
+→ R03 Repeat response remains idempotent
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/respond [200 OK, 456B, 10ms]
+  ✓  HTTP 200
+  ✓  Original first-response timestamp retained
+
+→ U04 Resolve
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/resolve [200 OK, 472B, 2ms]
+  ✓  HTTP 200
+  ✓  Resolved
+
+→ U12 Aggregate report
+  GET http://127.0.0.1:8765/aggregate-report [200 OK, 277B, 2ms]
+  ✓  HTTP 200
+  ✓  Only approved fields
+
+→ U12 Deny viewer aggregate
+  GET http://127.0.0.1:8765/aggregate-report [403 Forbidden, 174B, 2ms]
+  ✓  HTTP 403
+
+→ R04 Reject terminal-state re-resolution
+  PATCH http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7/resolve [409 Conflict, 178B, 3ms]
+  ✓  HTTP 409
+  ✓  Terminal state error
+
+→ R04 Read back terminal state
+  GET http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7 [200 OK, 472B, 2ms]
+  ✓  HTTP 200
+  ✓  State still resolved
+  ✓  Original resolution preserved
+
+→ R02 Missing authorization
+  GET http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7 [401 Unauthorized, 183B, 3ms]
+  ✓  HTTP 401
+  ✓  No ticket data leaked
+
+→ R02 Forged demo token
+  GET http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7 [401 Unauthorized, 183B, 1ms]
+  ✓  HTTP 401
+  ✓  Authentication failure
+
+→ U03 Create separate unassigned urgent ticket
+  POST http://127.0.0.1:8765/tickets [201 Created, 426B, 2ms]
+  ✓  HTTP 201
+  ✓  Unique ID and no response
+
+→ U03 Lead warning for unassigned urgent
+  GET http://127.0.0.1:8765/warnings [200 OK, 234B, 2ms]
+  ✓  HTTP 200
+  ✓  New urgent flagged
+
+→ U08 Alice list is scoped
+  GET http://127.0.0.1:8765/tickets [200 OK, 474B, 3ms]
+  ✓  HTTP 200
+  ✓  Only Alice ticket returned
+
+→ U08 Bob cannot read Alice resolved ticket
+  GET http://127.0.0.1:8765/tickets/3c37d056506c40a4b0e2076027b109e7 [403 Forbidden, 174B, 3ms]
+  ✓  HTTP 403
+  ✓  Only error returned
+
+→ R05 Reject nonboolean priority flag
+  POST http://127.0.0.1:8765/tickets [400 Bad Request, 180B, 3ms]
+  ✓  HTTP 400
+  ✓  Invalid flags reported
+
+→ U03 Reject assignment before triage
+  PATCH http://127.0.0.1:8765/tickets/bc3ad79414c345a3ab12060ed0a19573/assign [409 Conflict, 179B, 4ms]
+  ✓  HTTP 409
+  ✓  Triage required
+
+→ U09 Cross-check report denominators
+  GET http://127.0.0.1:8765/report [200 OK, 607B, 3ms]
+  ✓  HTTP 200
+  ✓  Total 2, timed 1, missing 1
+  ✓  Coverage 50%, compliance 100%
+  ✓  One open unassigned
+  ✓  Urgent count reconciles
+
+→ U12 Aggregate reconciles with detailed report
+  GET http://127.0.0.1:8765/aggregate-report [200 OK, 277B, 3ms]
+  ✓  HTTP 200
+  ✓  Two urgent, met 1, missing 1
+  ✓  Only allowed aggregate fields
+
+→ U07 Viewer blocked from detailed report
+  GET http://127.0.0.1:8765/report [403 Forbidden, 174B, 3ms]
+  ✓  HTTP 403
+  ✓  Report not disclosed
+
+┌─────────────────────────┬─────────────────┬─────────────────┐
+│                         │        executed │          failed │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│              iterations │               1 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│                requests │              28 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│            test-scripts │              28 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│      prerequest-scripts │               0 │               0 │
+├─────────────────────────┼─────────────────┼─────────────────┤
+│              assertions │              56 │               0 │
+├─────────────────────────┴─────────────────┴─────────────────┤
+│ total run duration: 544ms                                   │
+├─────────────────────────────────────────────────────────────┤
+│ total data received: 4.15kB (approx)                        │
+├─────────────────────────────────────────────────────────────┤
+│ average response time: 4ms [min: 1ms, max: 29ms, s.d.: 5ms] │
+└─────────────────────────────────────────────────────────────┘

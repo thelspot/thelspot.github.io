@@ -1,0 +1,16 @@
+{
+  "unique_tickets": 240,
+  "valid": 222,
+  "met": 127,
+  "missing": 18,
+  "invalid": 0,
+  "sla_pct": 57.21,
+  "coverage_pct": 92.5,
+  "median_minutes": 394.5,
+  "urgent_valid": 26,
+  "urgent_met": 18,
+  "urgent_pct": 69.23,
+  "open": 113,
+  "open_assigned": 82,
+  "assignment_pct": 72.57
+}

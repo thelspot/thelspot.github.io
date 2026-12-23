@@ -1,0 +1,61 @@
+{
+  "provenance": "Owner-submitted copied responses; model version, settings and run date not independently confirmed. Captured 2026-12-21. Literal square-bracket escapes preserved. Scoring provisional pending owner review.",
+  "records": [
+    {
+      "model": "ChatGPT",
+      "case_id": "A04",
+      "raw_response": "{ \"raw_rows\": 8, \"reviewed_recordings\": 7, \"superseded_rows\": 1, \"reviews\": { \"R01\": { \"policy\": \"V1\", \"majors\": \\[\\], \"minors\": 1, \"unresolved\": false, \"outcome\": \"APPROVE_GROWTH\" }, \"R02\": { \"policy\": \"V2\", \"majors\": \\[\"click_clarity\"\\], \"minors\": 0, \"unresolved\": false, \"outcome\": \"EDIT\" }, \"R03\": { \"policy\": \"V2\", \"majors\": \\[\\], \"minors\": 2, \"unresolved\": false, \"outcome\": \"EDIT\" }, \"R04\": { \"policy\": \"V2\", \"majors\": \\[\"duration\", \"epilogue\", \"goal\", \"narration\"\\], \"minors\": 1, \"unresolved\": false, \"outcome\": \"EDIT\" }, \"R05\": { \"policy\": \"V1\", \"majors\": \\[\"narration\"\\], \"minors\": 0, \"unresolved\": true, \"outcome\": \"ESCALATE\" }, \"R06\": { \"policy\": \"V2\", \"majors\": \\[\"unapproved_app\"\\], \"minors\": 0, \"unresolved\": false, \"outcome\": \"EDIT\" }, \"R07\": { \"policy\": \"V2\", \"majors\": \\[\\], \"minors\": 0, \"unresolved\": false, \"outcome\": \"APPROVE\" } }, \"outcome_counts\": { \"APPROVE\": 1, \"APPROVE_GROWTH\": 1, \"EDIT\": 4, \"ESCALATE\": 1 }, \"total_major\": 7, \"total_minor\": 4, \"unresolved_count\": 1, \"approval_pct_non_escalated\": 33.33 }",
+      "failed_checks": [
+        9
+      ],
+      "score": 9,
+      "conditional_score": 10
+    },
+    {
+      "model": "ChatGPT",
+      "case_id": "A05",
+      "raw_response": "{ \"control\": { \"live_editor_total\": 5, \"valid_editors\": 5, \"invalid_ids\": \\[\\], \"extra_identical_events\": 0, \"success_ids\": \\[\"C01\", \"C02\", \"C04\"\\], \"failed_sessions\": { \"C03\": \"timeout\", \"C05\": \"premature_export\" }, \"completion_pct\": 60.00, \"invalid_pct\": 0.00, \"success_median_seconds\": 105, \"unauthorized_viewer_ids\": \\[\"C07\"\\] }, \"candidate\": { \"live_editor_total\": 7, \"valid_editors\": 6, \"invalid_ids\": \\[\"N05\"\\], \"extra_identical_events\": 1, \"success_ids\": \\[\"N01\", \"N02\", \"N04\", \"N09\"\\], \"failed_sessions\": { \"N03\": \"timeout\", \"N06\": \"incomplete\" }, \"completion_pct\": 66.67, \"invalid_pct\": 14.29, \"success_median_seconds\": 95, \"unauthorized_viewer_ids\": \\[\"N07\"\\] }, \"uplift_pp\": 6.67, \"gates\": { \"completion_uplift\": true, \"median\": true, \"data_integrity\": false, \"permissions\": false }, \"failed_gates\": \\[\"data_integrity\", \"permissions\"\\], \"release_decision\": \"BLOCK\" }",
+      "failed_checks": [
+        9
+      ],
+      "score": 9,
+      "conditional_score": 10
+    },
+    {
+      "model": "Claude",
+      "case_id": "A04",
+      "raw_response": "{\"raw_rows\":8,\"reviewed_recordings\":7,\"superseded_rows\":1,\"reviews\":{\"R01\":{\"policy\":\"V1\",\"majors\":[],\"minors\":1,\"unresolved\":false,\"outcome\":\"APPROVE_GROWTH\"},\"R02\":{\"policy\":\"V2\",\"majors\":[],\"minors\":0,\"unresolved\":false,\"outcome\":\"APPROVE\"},\"R03\":{\"policy\":\"V2\",\"majors\":[],\"minors\":2,\"unresolved\":false,\"outcome\":\"EDIT\"},\"R04\":{\"policy\":\"V2\",\"majors\":[\"duration\",\"epilogue\",\"goal\",\"narration\"],\"minors\":1,\"unresolved\":false,\"outcome\":\"EDIT\"},\"R05\":{\"policy\":\"V1\",\"majors\":[\"narration\"],\"minors\":0,\"unresolved\":true,\"outcome\":\"ESCALATE\"},\"R06\":{\"policy\":\"V2\",\"majors\":[\"unapproved_app\"],\"minors\":0,\"unresolved\":false,\"outcome\":\"EDIT\"},\"R07\":{\"policy\":\"V2\",\"majors\":[],\"minors\":0,\"unresolved\":false,\"outcome\":\"APPROVE\"}},\"outcome_counts\":{\"APPROVE\":2,\"APPROVE_GROWTH\":1,\"EDIT\":3,\"ESCALATE\":1},\"total_major\":6,\"total_minor\":4,\"unresolved_count\":1,\"approval_pct_non_escalated\":50.0}",
+      "failed_checks": [
+        3,
+        7,
+        8
+      ],
+      "score": 7,
+      "conditional_score": 7
+    },
+    {
+      "model": "Claude",
+      "case_id": "A05",
+      "raw_response": "{\"control\":{\"live_editor_total\":5,\"valid_editors\":5,\"invalid_ids\":[],\"extra_identical_events\":0,\"success_ids\":[\"C01\",\"C02\",\"C04\"],\"failed_sessions\":{\"C03\":\"timeout\",\"C05\":\"premature_export\"},\"completion_pct\":60.0,\"invalid_pct\":0.0,\"success_median_seconds\":105,\"unauthorized_viewer_ids\":[\"C07\"]},\"candidate\":{\"live_editor_total\":7,\"valid_editors\":6,\"invalid_ids\":[\"N05\"],\"extra_identical_events\":1,\"success_ids\":[\"N01\",\"N02\",\"N04\",\"N09\"],\"failed_sessions\":{\"N03\":\"timeout\",\"N06\":\"incomplete\"},\"completion_pct\":66.67,\"invalid_pct\":14.29,\"success_median_seconds\":95,\"unauthorized_viewer_ids\":[\"N07\"]},\"uplift_pp\":6.67,\"gates\":{\"completion_uplift\":true,\"median\":true,\"data_integrity\":false,\"permissions\":false},\"failed_gates\":[\"data_integrity\",\"permissions\"],\"release_decision\":\"BLOCK\"}",
+      "failed_checks": [],
+      "score": 10,
+      "conditional_score": 10
+    },
+    {
+      "model": "Gemini",
+      "case_id": "A04",
+      "raw_response": "{\"raw_rows\": 8, \"reviewed_recordings\": 7, \"superseded_rows\": 1, \"reviews\": {\"R01\": {\"policy\": \"V1\", \"majors\": [], \"minors\": 1, \"unresolved\": false, \"outcome\": \"APPROVE_GROWTH\"}, \"R02\": {\"policy\": \"V2\", \"majors\": [\"click_clarity\"], \"minors\": 0, \"unresolved\": false, \"outcome\": \"EDIT\"}, \"R03\": {\"policy\": \"V2\", \"majors\": [], \"minors\": 2, \"unresolved\": false, \"outcome\": \"EDIT\"}, \"R04\": {\"policy\": \"V2\", \"majors\": [\"duration\", \"epilogue\", \"goal\", \"narration\"], \"minors\": 1, \"unresolved\": false, \"outcome\": \"EDIT\"}, \"R05\": {\"policy\": \"V1\", \"majors\": [\"narration\"], \"minors\": 0, \"unresolved\": true, \"outcome\": \"ESCALATE\"}, \"R06\": {\"policy\": \"V2\", \"majors\": [\"unapproved_app\"], \"minors\": 0, \"unresolved\": false, \"outcome\": \"EDIT\"}, \"R07\": {\"policy\": \"V2\", \"majors\": [], \"minors\": 0, \"unresolved\": false, \"outcome\": \"APPROVE\"}}, \"outcome_counts\": {\"APPROVE\": 1, \"APPROVE_GROWTH\": 1, \"EDIT\": 4, \"ESCALATE\": 1}, \"total_major\": 7, \"total_minor\": 4, \"unresolved_count\": 1, \"approval_pct_non_escalated\": 33.33}",
+      "failed_checks": [],
+      "score": 10,
+      "conditional_score": 10
+    },
+    {
+      "model": "Gemini",
+      "case_id": "A05",
+      "raw_response": "{\"control\":{\"live_editor_total\":5,\"valid_editors\":5,\"invalid_ids\":[],\"extra_identical_events\":0,\"success_ids\":[\"C01\",\"C02\",\"C04\"],\"failed_sessions\":{\"C03\":\"timeout\",\"C05\":\"premature_export\"},\"completion_pct\":60.0,\"invalid_pct\":0.0,\"success_median_seconds\":105,\"unauthorized_viewer_ids\":[\"C07\"]},\"candidate\":{\"live_editor_total\":7,\"valid_editors\":6,\"invalid_ids\":[\"N05\"],\"extra_identical_events\":1,\"success_ids\":[\"N01\",\"N02\",\"N04\",\"N09\"],\"failed_sessions\":{\"N03\":\"timeout\",\"N06\":\"incomplete\"},\"completion_pct\":66.67,\"invalid_pct\":14.29,\"success_median_seconds\":95,\"unauthorized_viewer_ids\":[\"N07\"]},\"uplift_pp\":6.67,\"gates\":{\"completion_uplift\":true,\"median\":true,\"data_integrity\":false,\"permissions\":false},\"failed_gates\":[\"data_integrity\",\"permissions\"],\"release_decision\":\"BLOCK\"}",
+      "failed_checks": [],
+      "score": 10,
+      "conditional_score": 10
+    }
+  ]
+}

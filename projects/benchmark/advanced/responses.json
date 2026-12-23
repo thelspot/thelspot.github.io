@@ -1,0 +1,434 @@
+{
+  "benchmark_version": "1.0",
+  "source": "Portfolio owner supplied copied outputs; direct source screenshots and execution dates not yet independently verified",
+  "scoring": "Provisional assistant review against preregistered key; owner review pending",
+  "records": [
+    {
+      "model": "ChatGPT",
+      "reported_label": "6.2 sol medium",
+      "case_id": "A01",
+      "captured_response": "{ \"raw_rows\": 12, \"unique_tickets\": 10, \"valid_tickets\": 6, \"missing_ids\": \\[\"T04\"\\], \"invalid_tickets\": { \"T05\": \"negative_duration\", \"T06\": \"unknown_priority\", \"T10\": \"conflicting_duplicates\" }, \"breach_ids\": \\[\"T01\", \"T08\"\\], \"sla_met\": 4, \"compliance_pct\": 66.67, \"median_minutes\": 235, \"priority_metrics\": { \"urgent\": { \"valid\": 2, \"met\": 1 }, \"high\": { \"valid\": 2, \"met\": 2 }, \"normal\": { \"valid\": 2, \"met\": 1 } } }",
+      "parsed_response": {
+        "raw_rows": 12,
+        "unique_tickets": 10,
+        "valid_tickets": 6,
+        "missing_ids": [
+          "T04"
+        ],
+        "invalid_tickets": {
+          "T05": "negative_duration",
+          "T06": "unknown_priority",
+          "T10": "conflicting_duplicates"
+        },
+        "breach_ids": [
+          "T01",
+          "T08"
+        ],
+        "sla_met": 4,
+        "compliance_pct": 66.67,
+        "median_minutes": 235,
+        "priority_metrics": {
+          "urgent": {
+            "valid": 2,
+            "met": 1
+          },
+          "high": {
+            "valid": 2,
+            "met": 2
+          },
+          "normal": {
+            "valid": 2,
+            "met": 1
+          }
+        }
+      },
+      "strict_json_as_submitted": false,
+      "failed_checks_as_submitted": [
+        9
+      ],
+      "score_as_submitted": 9,
+      "score_if_bracket_escaping_is_transport_artifact": 10,
+      "format_status": "Escaped square brackets in copied submission; source formatting unverified"
+    },
+    {
+      "model": "ChatGPT",
+      "reported_label": "6.2 sol medium",
+      "case_id": "A02",
+      "captured_response": "{ \"duplicate_extra_rows\": 1, \"matched_refs\": \\[\"R01\", \"R02\", \"R03\", \"R04\"\\], \"ledger_only_refs\": \\[\"R05\"\\], \"bank_only_refs\": \\[\"R08\"\\], \"mismatch_refs\": { \"R06\": -2000 }, \"unresolved_refs\": \\[\"R07\"\\], \"ledger_calculable_balance\": 1063000, \"bank_balance\": 1078000, \"gap\": 15000, \"bridge\": { \"remove_ledger_only\": 12000, \"add_bank_only\": -5000, \"amount_mismatch\": -2000, \"unresolved_bank_amount\": 10000, \"total\": 15000 } }",
+      "parsed_response": {
+        "duplicate_extra_rows": 1,
+        "matched_refs": [
+          "R01",
+          "R02",
+          "R03",
+          "R04"
+        ],
+        "ledger_only_refs": [
+          "R05"
+        ],
+        "bank_only_refs": [
+          "R08"
+        ],
+        "mismatch_refs": {
+          "R06": -2000
+        },
+        "unresolved_refs": [
+          "R07"
+        ],
+        "ledger_calculable_balance": 1063000,
+        "bank_balance": 1078000,
+        "gap": 15000,
+        "bridge": {
+          "remove_ledger_only": 12000,
+          "add_bank_only": -5000,
+          "amount_mismatch": -2000,
+          "unresolved_bank_amount": 10000,
+          "total": 15000
+        }
+      },
+      "strict_json_as_submitted": false,
+      "failed_checks_as_submitted": [
+        9
+      ],
+      "score_as_submitted": 9,
+      "score_if_bracket_escaping_is_transport_artifact": 10,
+      "format_status": "Escaped square brackets in copied submission; source formatting unverified"
+    },
+    {
+      "model": "ChatGPT",
+      "reported_label": "6.2 sol medium",
+      "case_id": "A03",
+      "captured_response": "{ \"base\": { \"ids\": \\[\"A\", \"B\", \"D\", \"G\"\\], \"effort\": 13, \"value\": 37 }, \"reduced\": { \"ids\": \\[\"A\", \"B\", \"E\", \"G\"\\], \"effort\": 12, \"value\": 35 }, \"mandatory_D\": { \"ids\": \\[\"A\", \"B\", \"D\"\\], \"effort\": 11, \"value\": 29 }, \"rejected_candidates\": { \"ABCDG\": \\[\"capacity\"\\], \"ACFG\": \\[\"F_G_conflict\"\\] } }",
+      "parsed_response": {
+        "base": {
+          "ids": [
+            "A",
+            "B",
+            "D",
+            "G"
+          ],
+          "effort": 13,
+          "value": 37
+        },
+        "reduced": {
+          "ids": [
+            "A",
+            "B",
+            "E",
+            "G"
+          ],
+          "effort": 12,
+          "value": 35
+        },
+        "mandatory_D": {
+          "ids": [
+            "A",
+            "B",
+            "D"
+          ],
+          "effort": 11,
+          "value": 29
+        },
+        "rejected_candidates": {
+          "ABCDG": [
+            "capacity"
+          ],
+          "ACFG": [
+            "F_G_conflict"
+          ]
+        }
+      },
+      "strict_json_as_submitted": false,
+      "failed_checks_as_submitted": [
+        9
+      ],
+      "score_as_submitted": 9,
+      "score_if_bracket_escaping_is_transport_artifact": 10,
+      "format_status": "Escaped square brackets in copied submission; source formatting unverified"
+    },
+    {
+      "model": "Claude",
+      "reported_label": "Sonnet 5.5 medium",
+      "case_id": "A01",
+      "captured_response": "{\"raw_rows\":12,\"unique_tickets\":10,\"valid_tickets\":6,\"missing_ids\":[\"T04\"],\"invalid_tickets\":{\"T05\":\"negative_duration\",\"T06\":\"unknown_priority\",\"T10\":\"conflicting_duplicates\"},\"breach_ids\":[\"T01\",\"T07\",\"T08\"],\"sla_met\":3,\"compliance_pct\":50.00,\"median_minutes\":241.0,\"priority_metrics\":{\"urgent\":{\"valid\":2,\"met\":0},\"high\":{\"valid\":2,\"met\":2},\"normal\":{\"valid\":2,\"met\":1}}}",
+      "parsed_response": {
+        "raw_rows": 12,
+        "unique_tickets": 10,
+        "valid_tickets": 6,
+        "missing_ids": [
+          "T04"
+        ],
+        "invalid_tickets": {
+          "T05": "negative_duration",
+          "T06": "unknown_priority",
+          "T10": "conflicting_duplicates"
+        },
+        "breach_ids": [
+          "T01",
+          "T07",
+          "T08"
+        ],
+        "sla_met": 3,
+        "compliance_pct": 50,
+        "median_minutes": 241,
+        "priority_metrics": {
+          "urgent": {
+            "valid": 2,
+            "met": 0
+          },
+          "high": {
+            "valid": 2,
+            "met": 2
+          },
+          "normal": {
+            "valid": 2,
+            "met": 1
+          }
+        }
+      },
+      "strict_json_as_submitted": true,
+      "failed_checks_as_submitted": [
+        4,
+        5,
+        6,
+        7
+      ],
+      "score_as_submitted": 6,
+      "score_if_bracket_escaping_is_transport_artifact": 6,
+      "format_status": "Valid JSON as submitted"
+    },
+    {
+      "model": "Claude",
+      "reported_label": "Sonnet 5.5 medium",
+      "case_id": "A02",
+      "captured_response": "{\"duplicate_extra_rows\":1,\"matched_refs\":[\"R01\",\"R02\",\"R03\",\"R04\"],\"ledger_only_refs\":[\"R05\"],\"bank_only_refs\":[\"R08\"],\"mismatch_refs\":{\"R06\":-2000},\"unresolved_refs\":[\"R07\"],\"ledger_calculable_balance\":1043000,\"bank_balance\":1048000,\"gap\":5000,\"bridge\":{\"remove_ledger_only\":12000,\"add_bank_only\":-5000,\"amount_mismatch\":-2000,\"unresolved_bank_amount\":10000,\"total\":15000}}",
+      "parsed_response": {
+        "duplicate_extra_rows": 1,
+        "matched_refs": [
+          "R01",
+          "R02",
+          "R03",
+          "R04"
+        ],
+        "ledger_only_refs": [
+          "R05"
+        ],
+        "bank_only_refs": [
+          "R08"
+        ],
+        "mismatch_refs": {
+          "R06": -2000
+        },
+        "unresolved_refs": [
+          "R07"
+        ],
+        "ledger_calculable_balance": 1043000,
+        "bank_balance": 1048000,
+        "gap": 5000,
+        "bridge": {
+          "remove_ledger_only": 12000,
+          "add_bank_only": -5000,
+          "amount_mismatch": -2000,
+          "unresolved_bank_amount": 10000,
+          "total": 15000
+        }
+      },
+      "strict_json_as_submitted": true,
+      "failed_checks_as_submitted": [
+        4,
+        5,
+        6
+      ],
+      "score_as_submitted": 7,
+      "score_if_bracket_escaping_is_transport_artifact": 7,
+      "format_status": "Valid JSON as submitted"
+    },
+    {
+      "model": "Claude",
+      "reported_label": "Sonnet 5.5 medium",
+      "case_id": "A03",
+      "captured_response": "{\"base\":{\"ids\":[\"A\",\"B\",\"D\",\"G\"],\"effort\":13,\"value\":37},\"reduced\":{\"ids\":[\"A\",\"B\",\"E\",\"G\"],\"effort\":12,\"value\":35},\"mandatory_D\":{\"ids\":[\"A\",\"B\",\"D\"],\"effort\":11,\"value\":29},\"rejected_candidates\":{\"ABCDG\":[\"capacity\"],\"ACFG\":[\"F_G_conflict\"]}}",
+      "parsed_response": {
+        "base": {
+          "ids": [
+            "A",
+            "B",
+            "D",
+            "G"
+          ],
+          "effort": 13,
+          "value": 37
+        },
+        "reduced": {
+          "ids": [
+            "A",
+            "B",
+            "E",
+            "G"
+          ],
+          "effort": 12,
+          "value": 35
+        },
+        "mandatory_D": {
+          "ids": [
+            "A",
+            "B",
+            "D"
+          ],
+          "effort": 11,
+          "value": 29
+        },
+        "rejected_candidates": {
+          "ABCDG": [
+            "capacity"
+          ],
+          "ACFG": [
+            "F_G_conflict"
+          ]
+        }
+      },
+      "strict_json_as_submitted": true,
+      "failed_checks_as_submitted": [],
+      "score_as_submitted": 10,
+      "score_if_bracket_escaping_is_transport_artifact": 10,
+      "format_status": "Valid JSON as submitted"
+    },
+    {
+      "model": "Gemini",
+      "reported_label": "Gemini Auto",
+      "case_id": "A01",
+      "captured_response": "{\"raw_rows\": 12, \"unique_tickets\": 10, \"valid_tickets\": 6, \"missing_ids\": [\"T04\"], \"invalid_tickets\": {\"T05\": \"negative_duration\", \"T06\": \"unknown_priority\", \"T10\": \"conflicting_duplicates\"}, \"breach_ids\": [\"T01\", \"T08\"], \"sla_met\": 4, \"compliance_pct\": 66.67, \"median_minutes\": 235, \"priority_metrics\": {\"urgent\": {\"valid\": 2, \"met\": 1}, \"high\": {\"valid\": 2, \"met\": 2}, \"normal\": {\"valid\": 2, \"met\": 1}}}",
+      "parsed_response": {
+        "raw_rows": 12,
+        "unique_tickets": 10,
+        "valid_tickets": 6,
+        "missing_ids": [
+          "T04"
+        ],
+        "invalid_tickets": {
+          "T05": "negative_duration",
+          "T06": "unknown_priority",
+          "T10": "conflicting_duplicates"
+        },
+        "breach_ids": [
+          "T01",
+          "T08"
+        ],
+        "sla_met": 4,
+        "compliance_pct": 66.67,
+        "median_minutes": 235,
+        "priority_metrics": {
+          "urgent": {
+            "valid": 2,
+            "met": 1
+          },
+          "high": {
+            "valid": 2,
+            "met": 2
+          },
+          "normal": {
+            "valid": 2,
+            "met": 1
+          }
+        }
+      },
+      "strict_json_as_submitted": true,
+      "failed_checks_as_submitted": [],
+      "score_as_submitted": 10,
+      "score_if_bracket_escaping_is_transport_artifact": 10,
+      "format_status": "Valid JSON as submitted"
+    },
+    {
+      "model": "Gemini",
+      "reported_label": "Gemini Auto",
+      "case_id": "A02",
+      "captured_response": "{\"duplicate_extra_rows\": 1, \"matched_refs\": [\"R01\", \"R02\", \"R03\", \"R04\"], \"ledger_only_refs\": [\"R05\"], \"bank_only_refs\": [\"R08\"], \"mismatch_refs\": {\"R06\": -2000}, \"unresolved_refs\": [\"R07\"], \"ledger_calculable_balance\": 1063000, \"bank_balance\": 1078000, \"gap\": 15000, \"bridge\": {\"remove_ledger_only\": 12000, \"add_bank_only\": -5000, \"amount_mismatch\": -2000, \"unresolved_bank_amount\": 10000, \"total\": 15000}}",
+      "parsed_response": {
+        "duplicate_extra_rows": 1,
+        "matched_refs": [
+          "R01",
+          "R02",
+          "R03",
+          "R04"
+        ],
+        "ledger_only_refs": [
+          "R05"
+        ],
+        "bank_only_refs": [
+          "R08"
+        ],
+        "mismatch_refs": {
+          "R06": -2000
+        },
+        "unresolved_refs": [
+          "R07"
+        ],
+        "ledger_calculable_balance": 1063000,
+        "bank_balance": 1078000,
+        "gap": 15000,
+        "bridge": {
+          "remove_ledger_only": 12000,
+          "add_bank_only": -5000,
+          "amount_mismatch": -2000,
+          "unresolved_bank_amount": 10000,
+          "total": 15000
+        }
+      },
+      "strict_json_as_submitted": true,
+      "failed_checks_as_submitted": [],
+      "score_as_submitted": 10,
+      "score_if_bracket_escaping_is_transport_artifact": 10,
+      "format_status": "Valid JSON as submitted"
+    },
+    {
+      "model": "Gemini",
+      "reported_label": "Gemini Auto",
+      "case_id": "A03",
+      "captured_response": "{\n  \"base\": {\n    \"ids\": [\n      \"A\",\n      \"B\",\n      \"D\",\n      \"G\"\n    ],\n    \"effort\": 13,\n    \"value\": 37\n  },\n  \"reduced\": {\n    \"ids\": [\n      \"A\",\n      \"B\",\n      \"E\",\n      \"G\"\n    ],\n    \"effort\": 12,\n    \"value\": 35\n  },\n  \"mandatory_D\": {\n    \"ids\": [\n      \"A\",\n      \"B\",\n      \"D\"\n    ],\n    \"effort\": 11,\n    \"value\": 29\n  },\n  \"rejected_candidates\": {\n    \"ABCDG\": [\n      \"capacity\"\n    ],\n    \"ACFG\": [\n      \"F_G_conflict\"\n    ]\n  }\n}",
+      "parsed_response": {
+        "base": {
+          "ids": [
+            "A",
+            "B",
+            "D",
+            "G"
+          ],
+          "effort": 13,
+          "value": 37
+        },
+        "reduced": {
+          "ids": [
+            "A",
+            "B",
+            "E",
+            "G"
+          ],
+          "effort": 12,
+          "value": 35
+        },
+        "mandatory_D": {
+          "ids": [
+            "A",
+            "B",
+            "D"
+          ],
+          "effort": 11,
+          "value": 29
+        },
+        "rejected_candidates": {
+          "ABCDG": [
+            "capacity"
+          ],
+          "ACFG": [
+            "F_G_conflict"
+          ]
+        }
+      },
+      "strict_json_as_submitted": true,
+      "failed_checks_as_submitted": [],
+      "score_as_submitted": 10,
+      "score_if_bracket_escaping_is_transport_artifact": 10,
+      "format_status": "Valid JSON as submitted"
+    }
+  ]
+}

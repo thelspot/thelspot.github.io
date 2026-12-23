@@ -1,0 +1,11 @@
+id,epic,persona,want,benefit,acceptance_criteria,priority
+P01,Intake,Customer,submit issue,get a ticket ID,Valid subject and body generate unique ID and New status; missing subject rejected,Must
+P02,Triage,Agent,select priority,handle urgent tickets first,Urgent/high/normal available; audit old and new values,Must
+P03,Queue,Agent,filter assigned open tickets,focus on work,Returned rows match both filters,Must
+P04,Status,Agent,resolve assigned ticket,close loop,Resolution required; status and time logged,Must
+P05,SLA,Lead,see overdue tickets,intervene,Warning when elapsed exceeds target and no first response,Must
+P06,Permissions,Viewer,read tickets,monitor status,Write action rejected for viewer,Must
+P07,Reopen,Agent,reopen closed ticket,reinvestigate,Transition to Triaged and audit timestamp,Should
+P08,Analytics,Lead,view SLA rate,identify bottlenecks,Rate uses valid timed responses and shows missing counts,Should
+P09,Search,Agent,find ticket by ID,resolve efficiently,Exact ID returns matching result only,Should
+P10,Export,Lead,download filtered results,report progress,Export matches visible filters,Could

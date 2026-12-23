@@ -1,0 +1,81 @@
+{
+  "native_export": {
+    "pass": true,
+    "errors": [],
+    "track_count": 3,
+    "frame_states": 192,
+    "visible_boxes": 188,
+    "keyframes": 53,
+    "min_iou": 0.951633,
+    "mean_iou": 0.985011,
+    "max_edge_error_px": 0.8
+  },
+  "negative_tests": [
+    {
+      "test": "Duplicate track ID",
+      "expected_error": "track identity",
+      "observed_errors": [
+        "track identity"
+      ],
+      "pass": true
+    },
+    {
+      "test": "Wrong class",
+      "expected_error": "label",
+      "observed_errors": [
+        "label"
+      ],
+      "pass": true
+    },
+    {
+      "test": "Missing frame",
+      "expected_error": "missing frame",
+      "observed_errors": [
+        "missing frame"
+      ],
+      "pass": true
+    },
+    {
+      "test": "Duplicate frame",
+      "expected_error": "frame uniqueness/range",
+      "observed_errors": [
+        "frame uniqueness/range"
+      ],
+      "pass": true
+    },
+    {
+      "test": "Incorrect full occlusion",
+      "expected_error": "visibility state",
+      "observed_errors": [
+        "visibility state"
+      ],
+      "pass": true
+    },
+    {
+      "test": "Missed pedestrian overlap",
+      "expected_error": "visibility state",
+      "observed_errors": [
+        "visibility state"
+      ],
+      "pass": true
+    },
+    {
+      "test": "Out of bounds",
+      "expected_error": "box bounds",
+      "observed_errors": [
+        "box bounds",
+        "geometry tolerance"
+      ],
+      "pass": true
+    },
+    {
+      "test": "Geometry drift",
+      "expected_error": "geometry tolerance",
+      "observed_errors": [
+        "geometry tolerance"
+      ],
+      "pass": true
+    }
+  ],
+  "scope": "Export vs source-derived geometry; not independent human QA, detector performance, or production certification."
+}

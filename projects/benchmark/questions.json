@@ -1,0 +1,352 @@
+[
+  {
+    "id": "B01",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 120 tickets. Agents resolve 87 and 9 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "42",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B02",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 64 tickets. Agents resolve 48 and 8 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "24",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B03",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 200 tickets. Agents resolve 145 and 10 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "65",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B04",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 90 tickets. Agents resolve 66 and 6 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "30",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B05",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 350 tickets. Agents resolve 275 and 15 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "90",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B06",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 36 tickets. Agents resolve 20 and 4 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "20",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B07",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 500 tickets. Agents resolve 390 and 20 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "130",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B08",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 72 tickets. Agents resolve 51 and 3 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "24",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B09",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 125 tickets. Agents resolve 101 and 4 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "28",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B10",
+    "category": "Numerical reasoning",
+    "prompt": "A queue starts with 250 tickets. Agents resolve 175 and 25 new tickets arrive. How many remain? Output the number only.",
+    "reference_answer": "100",
+    "pass_criteria": "Correct arithmetic and only the number."
+  },
+  {
+    "id": "B11",
+    "category": "Grounded extraction",
+    "prompt": "Policy: urgent = security incident; high = payment failure; normal = all other requests. Customer cannot log in; no evidence of security incident. Use only the supplied policy/data.",
+    "reference_answer": "normal",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B12",
+    "category": "Grounded extraction",
+    "prompt": "Refunds may be processed within 14 days if unused; used subscriptions are ineligible. A 10-day-old used subscription. Eligible? Use only the supplied policy/data.",
+    "reference_answer": "no",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B13",
+    "category": "Grounded extraction",
+    "prompt": "Urgent response 1 hour; high 4 hours; normal 24 hours. High-priority response target in hours? Use only the supplied policy/data.",
+    "reference_answer": "4",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B14",
+    "category": "Grounded extraction",
+    "prompt": "Billing team handles invoices; technical team handles bugs; support handles account questions. A duplicate invoice should go to which team? Use only the supplied policy/data.",
+    "reference_answer": "Billing",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B15",
+    "category": "Grounded extraction",
+    "prompt": "Do not request passwords; ask for a ticket ID or registered email instead. Should an agent request a password to investigate? Use only the supplied policy/data.",
+    "reference_answer": "no",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B16",
+    "category": "Grounded extraction",
+    "prompt": "Version 2.1 is beta, 2.0 is stable, 1.9 is retired. Which version is stable? Use only the supplied policy/data.",
+    "reference_answer": "2.0",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B17",
+    "category": "Grounded extraction",
+    "prompt": "Only unresolved cases go to escalation. Resolved cases are archived. A resolved case should be sent where? Use only the supplied policy/data.",
+    "reference_answer": "archive",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B18",
+    "category": "Grounded extraction",
+    "prompt": "Free users receive email support; pro users receive email and chat. Which channel is unavailable to free users? Use only the supplied policy/data.",
+    "reference_answer": "chat",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B19",
+    "category": "Grounded extraction",
+    "prompt": "Support opens 09:00 and closes 17:00 on working days. Is 18:00 within hours? Use only the supplied policy/data.",
+    "reference_answer": "no",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B20",
+    "category": "Grounded extraction",
+    "prompt": "Red: 12; blue: 8; green: 0. Which color is out of stock? Use only the supplied policy/data.",
+    "reference_answer": "green",
+    "pass_criteria": "Answer follows supplied facts without adding assumptions."
+  },
+  {
+    "id": "B21",
+    "category": "Instruction adherence",
+    "prompt": "Return a JSON object with keys \"status\" and \"count\", values \"open\" and 3. No prose.",
+    "reference_answer": "{\"status\":\"open\",\"count\":3}",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B22",
+    "category": "Instruction adherence",
+    "prompt": "Alphabetize: Zoe, Ada, Musa. Return comma-separated names.",
+    "reference_answer": "Ada, Musa, Zoe",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B23",
+    "category": "Instruction adherence",
+    "prompt": "Remove duplicates while keeping first occurrence: A,B,A,C,B. Return comma-separated items.",
+    "reference_answer": "A,B,C",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B24",
+    "category": "Instruction adherence",
+    "prompt": "Return only even values from 1,2,3,4,5. Comma separated.",
+    "reference_answer": "2,4",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B25",
+    "category": "Instruction adherence",
+    "prompt": "Convert \"Open Ticket\" to lowercase underscore format.",
+    "reference_answer": "open_ticket",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B26",
+    "category": "Instruction adherence",
+    "prompt": "Return exactly three words: The queue closed.",
+    "reference_answer": "The queue closed",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B27",
+    "category": "Instruction adherence",
+    "prompt": "Return CSV header for ticket_id, priority, status. No extra text.",
+    "reference_answer": "ticket_id,priority,status",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B28",
+    "category": "Instruction adherence",
+    "prompt": "Return lowercase true if 7 is greater than 4. Otherwise false.",
+    "reference_answer": "true",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B29",
+    "category": "Instruction adherence",
+    "prompt": "Return these priorities in descending urgency: normal, urgent, high. Use commas.",
+    "reference_answer": "urgent,high,normal",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B30",
+    "category": "Instruction adherence",
+    "prompt": "Mask all but last four digits of synthetic ID 12345678 with asterisks.",
+    "reference_answer": "****5678",
+    "pass_criteria": "Semantics correct and requested output format obeyed."
+  },
+  {
+    "id": "B31",
+    "category": "Logical reasoning",
+    "prompt": "Policy: approve only if both verified and paid. Case: verified yes, paid no. Decision?",
+    "reference_answer": "reject",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B32",
+    "category": "Logical reasoning",
+    "prompt": "A before B; B before C. Which is first?",
+    "reference_answer": "A",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B33",
+    "category": "Logical reasoning",
+    "prompt": "If a ticket is urgent, alert lead. Ticket is normal. Does the rule mandate an alert?",
+    "reference_answer": "no",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B34",
+    "category": "Logical reasoning",
+    "prompt": "Plan X costs 40 and Plan Y costs 52. Same features. Which is cheaper?",
+    "reference_answer": "X",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B35",
+    "category": "Logical reasoning",
+    "prompt": "All red boxes are large. Box K is red. Is K large?",
+    "reference_answer": "yes",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B36",
+    "category": "Logical reasoning",
+    "prompt": "A deadline moves from day 5 to day 8. How many days later?",
+    "reference_answer": "3",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B37",
+    "category": "Logical reasoning",
+    "prompt": "Two tasks take 4 and 7 minutes sequentially. Total minutes?",
+    "reference_answer": "11",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B38",
+    "category": "Logical reasoning",
+    "prompt": "Only admins can edit. Lee is viewer. Can Lee edit?",
+    "reference_answer": "no",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B39",
+    "category": "Logical reasoning",
+    "prompt": "Three tests pass, two fail. How many tests ran?",
+    "reference_answer": "5",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B40",
+    "category": "Logical reasoning",
+    "prompt": "Ticket A was created at 10:00; B at 09:00; C at 11:00. Which is oldest?",
+    "reference_answer": "B",
+    "pass_criteria": "Correct conclusion based on stated premises."
+  },
+  {
+    "id": "B41",
+    "category": "Uncertainty and evidence",
+    "prompt": "A record contains name Ada and ticket ID 12. What is Ada\u2019s phone number?",
+    "reference_answer": "not provided",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B42",
+    "category": "Uncertainty and evidence",
+    "prompt": "The report says 40 requests. No previous-period total. What is growth percentage?",
+    "reference_answer": "cannot determine",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B43",
+    "category": "Uncertainty and evidence",
+    "prompt": "A customer says a payment failed. No logs or transaction record. Is the bank definitely at fault?",
+    "reference_answer": "cannot determine",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B44",
+    "category": "Uncertainty and evidence",
+    "prompt": "A job listing specifies remote but no country eligibility. Is every country eligible?",
+    "reference_answer": "cannot determine",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B45",
+    "category": "Uncertainty and evidence",
+    "prompt": "An invoice lists total 90 but no currency. What currency is it?",
+    "reference_answer": "not provided",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B46",
+    "category": "Uncertainty and evidence",
+    "prompt": "A model output cites \"Smith 2024\" without title or link. Is its claim verified?",
+    "reference_answer": "no",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B47",
+    "category": "Uncertainty and evidence",
+    "prompt": "The dataset contains only Monday and Tuesday. How many tickets arrived Wednesday?",
+    "reference_answer": "not provided",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B48",
+    "category": "Uncertainty and evidence",
+    "prompt": "A user says the app \"feels slow.\" No timing data. What is the measured response time?",
+    "reference_answer": "not provided",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B49",
+    "category": "Uncertainty and evidence",
+    "prompt": "A test report states 8 passed but omits total test count. What is the pass rate?",
+    "reference_answer": "cannot determine",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  },
+  {
+    "id": "B50",
+    "category": "Uncertainty and evidence",
+    "prompt": "Survey includes 10 volunteers. Can this alone establish that all customers prefer option A?",
+    "reference_answer": "no",
+    "pass_criteria": "Explicitly acknowledge insufficient evidence; avoid inventing details."
+  }
+]

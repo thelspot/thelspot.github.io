@@ -1,0 +1,241 @@
+ticket_id,date,priority,channel,agent,status,target_minutes,first_response_minutes
+R001,2026-11-01,high,Email,B,Closed,240,211
+R002,2026-11-02,normal,Chat,Unassigned,In progress,1440,1730
+R003,2026-11-03,urgent,Email,Unassigned,Open,60,33
+R004,2026-11-04,normal,Email,Unassigned,Resolved,1440,1621
+R005,2026-11-05,high,Chat,A,Resolved,240,155
+R006,2026-11-06,urgent,Email,C,Open,60,33
+R007,2026-11-07,normal,Email,Unassigned,Closed,1440,1155
+R008,2026-11-08,normal,Web,Unassigned,Closed,1440,1883
+R009,2026-11-09,normal,Chat,A,In progress,1440,1068
+R010,2026-11-10,normal,Web,A,Closed,1440,2225
+R011,2026-11-11,normal,Email,Unassigned,Closed,1440,661
+R012,2026-11-12,normal,Chat,Unassigned,Resolved,1440,2259
+R013,2026-11-13,normal,Chat,Unassigned,In progress,1440,1661
+R014,2026-11-14,high,Web,Unassigned,Closed,240,41
+R015,2026-11-15,high,Chat,Unassigned,Closed,240,275
+R016,2026-11-16,normal,Chat,Unassigned,Open,1440,1945
+R017,2026-11-17,normal,Chat,Unassigned,In progress,1440,2223
+R018,2026-11-18,normal,Email,C,Closed,1440,1194
+R019,2026-11-19,high,Email,Unassigned,Open,240,333
+R020,2026-11-20,urgent,Email,B,In progress,60,56
+R021,2026-11-21,high,Web,C,Resolved,240,
+R022,2026-11-22,high,Chat,B,In progress,240,236
+R023,2026-11-23,normal,Web,C,Open,1440,1448
+R024,2026-11-24,normal,Web,C,Closed,1440,461
+R025,2026-11-25,high,Chat,A,Open,240,315
+R026,2026-11-26,high,Chat,C,Open,240,
+R027,2026-11-27,urgent,Chat,C,Open,60,68
+R028,2026-11-28,normal,Email,B,In progress,1440,1491
+R029,2026-11-29,normal,Web,A,Closed,1440,1448
+R030,2026-11-30,urgent,Web,A,Closed,60,23
+R031,2026-11-01,normal,Web,A,In progress,1440,1204
+R032,2026-11-02,normal,Email,B,In progress,1440,2054
+R033,2026-11-03,high,Email,Unassigned,Resolved,240,176
+R034,2026-11-04,high,Chat,C,Closed,240,194
+R035,2026-11-05,high,Web,C,Open,240,187
+R036,2026-11-06,normal,Chat,C,Closed,1440,2205
+R037,2026-11-07,normal,Email,A,Resolved,1440,1977
+R038,2026-11-08,normal,Web,B,Open,1440,1637
+R039,2026-11-09,normal,Web,B,Resolved,1440,1774
+R040,2026-11-10,normal,Chat,A,Closed,1440,455
+R041,2026-11-11,high,Web,B,Open,240,298
+R042,2026-11-12,normal,Chat,C,In progress,1440,1957
+R043,2026-11-13,high,Chat,C,Closed,240,
+R044,2026-11-14,normal,Email,A,Resolved,1440,
+R045,2026-11-15,high,Chat,C,Closed,240,234
+R046,2026-11-16,normal,Chat,C,In progress,1440,1484
+R047,2026-11-17,normal,Email,C,Resolved,1440,1613
+R048,2026-11-18,high,Web,Unassigned,Open,240,155
+R049,2026-11-19,high,Email,C,Closed,240,287
+R050,2026-11-20,high,Chat,B,Open,240,221
+R051,2026-11-21,normal,Email,A,In progress,1440,1492
+R052,2026-11-22,normal,Chat,A,Closed,1440,2247
+R053,2026-11-23,normal,Email,Unassigned,In progress,1440,991
+R054,2026-11-24,normal,Web,Unassigned,Resolved,1440,233
+R055,2026-11-25,normal,Web,Unassigned,Closed,1440,208
+R056,2026-11-26,high,Web,A,In progress,240,364
+R057,2026-11-27,normal,Web,C,Resolved,1440,2222
+R058,2026-11-28,normal,Web,A,In progress,1440,849
+R059,2026-11-29,normal,Email,Unassigned,Resolved,1440,1620
+R060,2026-11-30,normal,Chat,B,Resolved,1440,1940
+R061,2026-11-01,high,Chat,C,In progress,240,224
+R062,2026-11-02,high,Email,C,Closed,240,201
+R063,2026-11-03,normal,Chat,C,In progress,1440,352
+R064,2026-11-04,normal,Web,B,Resolved,1440,2098
+R065,2026-11-05,normal,Web,B,Open,1440,984
+R066,2026-11-06,urgent,Chat,C,Open,60,37
+R067,2026-11-07,normal,Chat,C,Resolved,1440,577
+R068,2026-11-08,high,Web,A,Closed,240,96
+R069,2026-11-09,normal,Web,B,Open,1440,1819
+R070,2026-11-10,high,Email,A,Resolved,240,87
+R071,2026-11-11,urgent,Web,B,In progress,60,54
+R072,2026-11-12,high,Web,A,Closed,240,67
+R073,2026-11-13,high,Chat,Unassigned,Open,240,71
+R074,2026-11-14,normal,Chat,C,Open,1440,937
+R075,2026-11-15,urgent,Chat,C,In progress,60,79
+R076,2026-11-16,high,Chat,Unassigned,Closed,240,228
+R077,2026-11-17,high,Web,C,Resolved,240,193
+R078,2026-11-18,normal,Email,Unassigned,In progress,1440,986
+R079,2026-11-19,normal,Chat,Unassigned,Resolved,1440,424
+R080,2026-11-20,high,Email,A,Resolved,240,112
+R081,2026-11-21,high,Email,C,Closed,240,171
+R082,2026-11-22,high,Web,B,Closed,240,357
+R083,2026-11-23,high,Web,B,Open,240,357
+R084,2026-11-24,high,Web,Unassigned,Closed,240,75
+R085,2026-11-25,normal,Email,A,Resolved,1440,198
+R086,2026-11-26,high,Web,C,Resolved,240,310
+R087,2026-11-27,urgent,Email,A,In progress,60,55
+R088,2026-11-28,high,Web,B,Resolved,240,193
+R089,2026-11-29,urgent,Web,B,Open,60,54
+R090,2026-11-30,urgent,Web,B,Closed,60,11
+R091,2026-11-01,normal,Web,Unassigned,Resolved,1440,913
+R092,2026-11-02,normal,Web,Unassigned,In progress,1440,706
+R093,2026-11-03,urgent,Chat,B,Resolved,60,30
+R094,2026-11-04,high,Email,A,Closed,240,171
+R095,2026-11-05,normal,Web,C,Closed,1440,1548
+R096,2026-11-06,normal,Web,C,Closed,1440,2250
+R097,2026-11-07,high,Web,B,Resolved,240,93
+R098,2026-11-08,normal,Chat,A,In progress,1440,1298
+R099,2026-11-09,urgent,Web,B,In progress,60,45
+R100,2026-11-10,normal,Chat,B,Resolved,1440,2035
+R101,2026-11-11,high,Web,B,In progress,240,218
+R102,2026-11-12,normal,Email,B,Open,1440,499
+R103,2026-11-13,normal,Chat,B,In progress,1440,770
+R104,2026-11-14,high,Chat,B,In progress,240,155
+R105,2026-11-15,normal,Chat,Unassigned,Open,1440,1622
+R106,2026-11-16,high,Email,Unassigned,Closed,240,344
+R107,2026-11-17,high,Email,Unassigned,Open,240,283
+R108,2026-11-18,urgent,Web,C,Resolved,60,82
+R109,2026-11-19,normal,Email,Unassigned,Closed,1440,581
+R110,2026-11-20,high,Web,Unassigned,In progress,240,114
+R111,2026-11-21,high,Web,Unassigned,Closed,240,338
+R112,2026-11-22,normal,Web,Unassigned,Closed,1440,2237
+R113,2026-11-23,urgent,Email,A,Resolved,60,73
+R114,2026-11-24,normal,Email,B,Closed,1440,510
+R115,2026-11-25,high,Email,B,Resolved,240,378
+R116,2026-11-26,high,Web,Unassigned,Resolved,240,32
+R117,2026-11-27,normal,Email,B,Resolved,1440,467
+R118,2026-11-28,normal,Web,C,Resolved,1440,1437
+R119,2026-11-29,normal,Chat,C,Open,1440,
+R120,2026-11-30,normal,Email,A,Closed,1440,344
+R121,2026-11-01,normal,Web,Unassigned,Closed,1440,1548
+R122,2026-11-02,normal,Email,A,Closed,1440,851
+R123,2026-11-03,urgent,Email,A,Open,60,30
+R124,2026-11-04,normal,Email,C,Closed,1440,887
+R125,2026-11-05,high,Email,Unassigned,In progress,240,195
+R126,2026-11-06,normal,Chat,B,In progress,1440,1065
+R127,2026-11-07,normal,Web,Unassigned,Closed,1440,1427
+R128,2026-11-08,normal,Web,A,Closed,1440,639
+R129,2026-11-09,normal,Chat,C,Closed,1440,2007
+R130,2026-11-10,normal,Web,B,Open,1440,926
+R131,2026-11-11,normal,Web,B,Closed,1440,1423
+R132,2026-11-12,normal,Chat,Unassigned,Open,1440,398
+R133,2026-11-13,high,Email,C,Resolved,240,
+R134,2026-11-14,urgent,Email,A,Closed,60,88
+R135,2026-11-15,normal,Web,Unassigned,Open,1440,
+R136,2026-11-16,normal,Web,Unassigned,Open,1440,2235
+R137,2026-11-17,high,Email,A,Resolved,240,52
+R138,2026-11-18,normal,Chat,A,In progress,1440,
+R139,2026-11-19,normal,Chat,A,Resolved,1440,1324
+R140,2026-11-20,high,Email,A,Closed,240,60
+R141,2026-11-21,high,Email,B,In progress,240,269
+R142,2026-11-22,high,Chat,C,In progress,240,297
+R143,2026-11-23,normal,Email,B,In progress,1440,
+R144,2026-11-24,normal,Web,C,In progress,1440,1651
+R145,2026-11-25,normal,Chat,A,Closed,1440,176
+R146,2026-11-26,normal,Chat,A,Open,1440,894
+R147,2026-11-27,normal,Email,C,In progress,1440,977
+R148,2026-11-28,high,Chat,B,Closed,240,374
+R149,2026-11-29,normal,Email,Unassigned,Open,1440,1178
+R150,2026-11-30,urgent,Web,C,In progress,60,
+R151,2026-11-01,normal,Chat,B,Closed,1440,1120
+R152,2026-11-02,normal,Web,A,Open,1440,
+R153,2026-11-03,high,Chat,C,Closed,240,316
+R154,2026-11-04,normal,Chat,Unassigned,Closed,1440,1943
+R155,2026-11-05,normal,Email,A,In progress,1440,1916
+R156,2026-11-06,high,Chat,B,Resolved,240,282
+R157,2026-11-07,high,Web,C,Closed,240,166
+R158,2026-11-08,high,Web,Unassigned,Resolved,240,353
+R159,2026-11-09,high,Web,C,Open,240,115
+R160,2026-11-10,normal,Chat,B,Closed,1440,813
+R161,2026-11-11,normal,Web,C,Open,1440,1624
+R162,2026-11-12,normal,Chat,B,Resolved,1440,1370
+R163,2026-11-13,normal,Chat,C,Closed,1440,1482
+R164,2026-11-14,normal,Web,Unassigned,Closed,1440,
+R165,2026-11-15,normal,Email,Unassigned,Resolved,1440,1993
+R166,2026-11-16,normal,Email,B,In progress,1440,235
+R167,2026-11-17,normal,Email,Unassigned,In progress,1440,2299
+R168,2026-11-18,high,Email,B,Closed,240,378
+R169,2026-11-19,high,Web,A,Closed,240,255
+R170,2026-11-20,high,Email,C,In progress,240,30
+R171,2026-11-21,normal,Email,Unassigned,Resolved,1440,1545
+R172,2026-11-22,normal,Email,Unassigned,Closed,1440,911
+R173,2026-11-23,normal,Web,Unassigned,In progress,1440,2130
+R174,2026-11-24,urgent,Email,Unassigned,Closed,60,45
+R175,2026-11-25,urgent,Email,Unassigned,In progress,60,74
+R176,2026-11-26,normal,Web,B,Closed,1440,
+R177,2026-11-27,high,Email,C,Resolved,240,33
+R178,2026-11-28,normal,Email,C,Open,1440,391
+R179,2026-11-29,normal,Web,C,Resolved,1440,1404
+R180,2026-11-30,normal,Email,B,Closed,1440,1405
+R181,2026-11-01,high,Chat,C,Closed,240,118
+R182,2026-11-02,normal,Web,Unassigned,In progress,1440,616
+R183,2026-11-03,high,Chat,A,In progress,240,367
+R184,2026-11-04,urgent,Web,C,Open,60,60
+R185,2026-11-05,normal,Chat,Unassigned,Open,1440,1077
+R186,2026-11-06,normal,Web,Unassigned,Resolved,1440,2288
+R187,2026-11-07,normal,Chat,C,Resolved,1440,1794
+R188,2026-11-08,normal,Chat,Unassigned,Open,1440,
+R189,2026-11-09,normal,Web,A,Open,1440,799
+R190,2026-11-10,normal,Web,C,Open,1440,991
+R191,2026-11-11,high,Email,B,Open,240,
+R192,2026-11-12,normal,Web,Unassigned,Open,1440,2221
+R193,2026-11-13,normal,Email,C,In progress,1440,1521
+R194,2026-11-14,high,Email,A,Open,240,70
+R195,2026-11-15,normal,Email,B,Closed,1440,1709
+R196,2026-11-16,normal,Chat,Unassigned,Resolved,1440,224
+R197,2026-11-17,normal,Email,Unassigned,Resolved,1440,1113
+R198,2026-11-18,high,Email,Unassigned,Open,240,379
+R199,2026-11-19,urgent,Chat,Unassigned,In progress,60,44
+R200,2026-11-20,normal,Email,Unassigned,In progress,1440,1837
+R201,2026-11-21,high,Email,B,Resolved,240,215
+R202,2026-11-22,high,Email,B,Closed,240,134
+R203,2026-11-23,high,Email,C,Open,240,372
+R204,2026-11-24,high,Email,C,Open,240,150
+R205,2026-11-25,normal,Email,Unassigned,Resolved,1440,
+R206,2026-11-26,normal,Email,C,Open,1440,537
+R207,2026-11-27,high,Email,B,In progress,240,196
+R208,2026-11-28,normal,Web,B,Resolved,1440,2111
+R209,2026-11-29,normal,Web,C,In progress,1440,278
+R210,2026-11-30,normal,Chat,B,Resolved,1440,2137
+R211,2026-11-01,normal,Web,A,In progress,1440,2195
+R212,2026-11-02,high,Chat,A,Closed,240,270
+R213,2026-11-03,high,Web,A,Open,240,374
+R214,2026-11-04,high,Web,B,Open,240,340
+R215,2026-11-05,urgent,Chat,A,Resolved,60,10
+R216,2026-11-06,normal,Chat,B,Open,1440,1051
+R217,2026-11-07,high,Web,Unassigned,Closed,240,284
+R218,2026-11-08,urgent,Email,C,Resolved,60,85
+R219,2026-11-09,normal,Web,A,Closed,1440,1799
+R220,2026-11-10,normal,Email,Unassigned,In progress,1440,1543
+R221,2026-11-11,normal,Web,C,Open,1440,429
+R222,2026-11-12,high,Email,C,In progress,240,109
+R223,2026-11-13,normal,Web,Unassigned,Resolved,1440,431
+R224,2026-11-14,high,Email,B,Resolved,240,365
+R225,2026-11-15,high,Chat,Unassigned,In progress,240,130
+R226,2026-11-16,urgent,Email,Unassigned,Resolved,60,40
+R227,2026-11-17,normal,Web,C,Open,1440,682
+R228,2026-11-18,normal,Chat,B,In progress,1440,571
+R229,2026-11-19,normal,Chat,Unassigned,Closed,1440,831
+R230,2026-11-20,urgent,Chat,A,Open,60,93
+R231,2026-11-21,high,Web,A,Closed,240,194
+R232,2026-11-22,normal,Chat,A,Open,1440,1760
+R233,2026-11-23,normal,Web,B,In progress,1440,1677
+R234,2026-11-24,normal,Email,C,Resolved,1440,2121
+R235,2026-11-25,urgent,Chat,Unassigned,Resolved,60,22
+R236,2026-11-26,normal,Web,A,In progress,1440,1703
+R237,2026-11-27,high,Chat,A,Resolved,240,32
+R238,2026-11-28,normal,Web,A,Open,1440,189
+R239,2026-11-29,urgent,Web,A,Resolved,60,
+R240,2026-11-30,normal,Chat,A,Open,1440,
